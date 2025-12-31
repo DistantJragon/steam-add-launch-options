@@ -1,0 +1,2113 @@
+"UserLocalConfigStore"
+{
+	"Broadcast"
+	{
+		"Permissions"		"1"
+	}
+	"ParentalSettings"
+	{
+		"settings"		"09f92c60090000000010011a0f426c6f636b20616c6c2067616d65732a0608cab40f100130063a0811c8f2ca4b1afaf9422054cb7777fb85a8e7b2c7ee021f0d7210c809e6ec1d54daa546929872172ae8df48005080205a186c75696769796f7368693230313440676d61696c2e636f6d680070007a008201009801079801c4a70f9801c292149801eef01598019aaf169801a8b134980194db3a9801eeb0409801e0ab419801c0f94398019096489801f0fe4b980186f45498018ad7569801ce955b9801e2b8609801beb1639801e89b739801848885019801aeac8f019801e29fab019801fea2df01"
+		"Signature"		"7b3a89bf7346d55a7b966dd0bc7985ad9555c18eaf0dd12c9e7ffcb4d15ce06c6031ba1d734da428bebbfd74abc6246ad0cfd12829d8fe181aef77c0e8878d6a233fd50918021e7efb68a335a47ac138e6192f5db96a7e7de1b23c9bed343dfd682eec11f5464394b0744461966e64af0190f9d612cc8abfd55abe6078071a5529f3530c8401f51c754971df80f8abbd4ff6a5d99920f10109276d1df3f8cf65b1b5e4a8e1d8d6dff35168c385ed12cc60e5c1fbdae1c83d890ea6890677ab8667ec252aa13e298e148b3fc5cc5812b548e5fae06ae4c9b90dd1d631a618283e66fdc5769bed2eacc0f769cd8b65a651e53472cfc299251b855a3463668b18b0"
+	}
+	"streaming_v2"
+	{
+		"EnableStreaming"		"1"
+	}
+	"friends"
+	{
+		"157297913"
+		{
+			"NameHistory"
+			{
+				"0"		"DistantJragon"
+			}
+			"avatar"		"9d556f42e4932ca217362428e7bcc5119b0bda5b"
+			"name"		"DistantJragon"
+		}
+		"PersonaName"		"DistantJragon"
+		"communitypreferences"		"188c99aaa4062000280330013800"
+		"contentdescriptorpreferences"		"0a0208010a0208030a020804"
+		"103582791433980119"
+		{
+			"name"		"PAYDAY 2"
+			"avatar"		"a6abc0d0c1e79c0b5b0f5c8ab81ce9076a542414"
+		}
+		"886610696"
+		{
+			"name"		"WingDin9"
+			"NameHistory"
+			{
+				"0"		"WingDin9"
+			}
+			"avatar"		"63b6e26fb506c651b9eda100af8abd0533d140de"
+		}
+		"883219596"
+		{
+			"name"		"DrErma"
+			"NameHistory"
+			{
+				"0"		"DrErma"
+			}
+			"avatar"		"0b2febdead253dbeed26c68930af541034d003d8"
+		}
+		"177038165"
+		{
+			"name"		"GANGBANG САВЕЛИЙ"
+			"NameHistory"
+			{
+				"0"		"GANGBANG САВЕЛИЙ"
+			}
+			"avatar"		"7dda17bc29f314c256e688800773dcceb3f6346e"
+		}
+		"398771849"
+		{
+			"name"		"DamItsKyle"
+			"NameHistory"
+			{
+				"0"		"DamItsKyle"
+			}
+			"avatar"		"0df0e4e59a43af0542fec18f81c5e83c368fe8e0"
+		}
+		"94399223"
+		{
+			"name"		"Uncle Gaycub"
+			"NameHistory"
+			{
+				"0"		"Uncle Gaycub"
+			}
+			"avatar"		"65df975ad5fb00b8403e292c45c3804266e2b054"
+		}
+		"1132558664"
+		{
+			"name"		"Soaring Icarus"
+			"NameHistory"
+			{
+				"0"		"Soaring Icarus"
+			}
+			"avatar"		"2e8da0ed5bc972dc7c8989fa0e72a6662b8cc2a8"
+		}
+		"1049568397"
+		{
+			"name"		"Zhil72"
+			"NameHistory"
+			{
+				"0"		"Zhil72"
+			}
+			"avatar"		"919ffa8073baa80ee3fa421e02bd59ecdf75e260"
+		}
+		"121545501"
+		{
+			"name"		"pickledtiger712"
+			"NameHistory"
+			{
+				"0"		"pickledtiger712"
+				"1"		"Yoichi Asakawa"
+				"2"		"yoichi pawjob"
+			}
+			"avatar"		"371a6775691874398a33fa97324c4fe498fbf1ca"
+		}
+		"37667275"
+		{
+			"name"		"SGTGunner"
+			"NameHistory"
+			{
+				"0"		"SGTGunner"
+			}
+			"avatar"		"29cbce3aad82b7f4ab17791df37f271bfce497e9"
+		}
+		"1116560185"
+		{
+			"name"		"Chuy0229"
+			"NameHistory"
+			{
+				"0"		"Chuy0229"
+			}
+		}
+		"400593755"
+		{
+			"name"		"Kiderino"
+			"NameHistory"
+			{
+				"0"		"Kiderino"
+			}
+			"avatar"		"681ec3775902f01b637a09ca655d6cc5950ac279"
+		}
+		"166511211"
+		{
+			"name"		"Draco"
+			"NameHistory"
+			{
+				"0"		"Draco"
+			}
+			"avatar"		"4132825aa702723569ae7995fc35eca3322d7a81"
+		}
+		"103582791438304994"
+		{
+			"name"		"Elite Survivors In the World"
+			"tag"		"R.E.P.Z"
+			"avatar"		"13eadfdbaf9b214692d612b2023309a011b16caf"
+		}
+		"103582791439184810"
+		{
+			"name"		"Whiteshield Inc."
+			"tag"		"=wsi="
+			"avatar"		"1383f3a02d2e0309da310b4607fd50c18949cff1"
+		}
+		"467872769"
+		{
+			"name"		"Jabe"
+			"NameHistory"
+			{
+				"0"		"Jabe"
+			}
+			"avatar"		"6330c0531c83e7262767b52a29728f6801bcc289"
+		}
+		"377459347"
+		{
+			"name"		"Blu Solo Cup"
+			"NameHistory"
+			{
+				"0"		"Blu Solo Cup"
+			}
+			"avatar"		"feb554f56061664a79d915e955cff5bc62af735b"
+		}
+		"352095626"
+		{
+			"name"		"Vázquez"
+			"NameHistory"
+			{
+				"0"		"Vázquez"
+			}
+			"avatar"		"ecc161344dadaf9f92c7ade1d1128fb684372341"
+		}
+		"202671089"
+		{
+			"name"		"Void Spark"
+			"NameHistory"
+			{
+				"0"		"Void Spark"
+			}
+			"avatar"		"52b604aa1e3473904f112100d322742aa7d3e483"
+		}
+		"436643780"
+		{
+			"name"		"Syd4r"
+			"NameHistory"
+			{
+				"0"		"Syd4r"
+			}
+			"avatar"		"f8bf7930570858a1be39c53cbfedb008b0b5aeaf"
+		}
+		"305621230"
+		{
+			"name"		"KTKomodo"
+			"NameHistory"
+			{
+				"0"		"KTKomodo"
+			}
+			"avatar"		"b0bbe56bd8ed4132de8714745c5470bed4bbc035"
+		}
+		"474453494"
+		{
+			"name"		"appl"
+			"NameHistory"
+			{
+				"0"		"appl"
+			}
+			"avatar"		"42e721562453f9cb9278c39faa8e74435ff2c011"
+		}
+		"Notifications_ShowIngame"		"0"
+		"Notifications_ShowOnline"		"0"
+		"Notifications_ShowMessage"		"1"
+		"Notifications_EventsAndAnnouncements"		"1"
+		"Sounds_PlayIngame"		"0"
+		"Sounds_PlayOnline"		"0"
+		"Sounds_PlayMessage"		"1"
+		"Sounds_EventsAndAnnouncements"		"0"
+		"ChatFlashMode"		"0"
+		"DoNotDisturb"		"0"
+		"SignIntoFriends"		"1"
+		"103582791456663451"
+		{
+			"name"		"Deep Rock Galactic"
+			"avatar"		"e033e23c29a192a17c16a7645a2b423ac64ff447"
+		}
+		"103582791462489355"
+		{
+			"name"		"Satisfactory"
+			"avatar"		"ee3406fe5ec813b1987ad67e37e5cd6fb4f620e6"
+		}
+	}
+	"SharedAuth"
+	{
+		"id"		"888925178"
+		"AuthData"		"c853dec9fdaeca33477794de40050f6d1c0c820ffbb825db8680719cb79db008"
+	}
+	"Offline"
+	{
+		"Ticket"		"08f9d9804b1598c01869"
+		"Signature"		"83afa73d88a5ecd683cb3bbe6c2aab5f6dfdcdef363d8e4afea075d8ebb1efb0eaa081bc6f08d4faf6df575a7433c4a36fc5f5f00080dd40013447f9938dcb1ff4dd8532ff7f5feaf282cd85c7683a930ac28f15c701a0008259639e16d9d0479395e6d134bb3775a06ef0e28c6266c9ba5239a498f51c6196ca4ca905d4abdf691b7f196a21cdededba018ac981c0b3dd87d379060198cdfe56de72f3a524120a7df79ec1889b57a797736ba2736a609fd716c44606a1ad6c7984c19b0baa435fbcd5fdfd927247c3fbf1875167cd985c7bdce585d1658a63e395da872b829a68112d37fd14729403f6975c09e73d6e14826d838133e1e7a7343d8e8d790d8e"
+		"EncryptedTicket"		"0a2074db8ab792357015b3195d8ec931c3ad9418c8aaa2fb9d96b7efc1129df2668e12800283afa73d88a5ecd683cb3bbe6c2aab5f6dfdcdef363d8e4afea075d8ebb1efb0eaa081bc6f08d4faf6df575a7433c4a36fc5f5f00080dd40013447f9938dcb1ff4dd8532ff7f5feaf282cd85c7683a930ac28f15c701a0008259639e16d9d0479395e6d134bb3775a06ef0e28c6266c9ba5239a498f51c6196ca4ca905d4abdf691b7f196a21cdededba018ac981c0b3dd87d379060198cdfe56de72f3a524120a7df79ec1889b57a797736ba2736a609fd716c44606a1ad6c7984c19b0baa435fbcd5fdfd927247c3fbf1875167cd985c7bdce585d1658a63e395da872b829a68112d37fd14729403f6975c09e73d6e14826d838133e1e7a7343d8e8d790d8e18062208e47af2d39111144b28043208d25f5119b49e17a8"
+		"EncryptedSignature"		"83afa73d88a5ecd683cb3bbe6c2aab5f6dfdcdef363d8e4afea075d8ebb1efb0eaa081bc6f08d4faf6df575a7433c4a36fc5f5f00080dd40013447f9938dcb1ff4dd8532ff7f5feaf282cd85c7683a930ac28f15c701a0008259639e16d9d0479395e6d134bb3775a06ef0e28c6266c9ba5239a498f51c6196ca4ca905d4abdf691b7f196a21cdededba018ac981c0b3dd87d379060198cdfe56de72f3a524120a7df79ec1889b57a797736ba2736a609fd716c44606a1ad6c7984c19b0baa435fbcd5fdfd927247c3fbf1875167cd985c7bdce585d1658a63e395da872b829a68112d37fd14729403f6975c09e73d6e14826d838133e1e7a7343d8e8d790d8e"
+	}
+	"apptickets"
+	{
+		"7"		"3200000004000000f92c60090100100107000000fe0a67491a01a8c00000000098c018691870346901000000000000000000a16a7dbff17247a5ed60325bfa0970f921a64450a0222bec68bf46e44e73aec50bc8d0b8db4b26f538aea0e897b4869b268cb83a8d9d8027354dae15d5d67183ea6f347e5c26a645ba2d333c69dc2dcd9af7411fbbc95dc698eb3b0e895407a4d51c58b6aef90cf5dbd9e21c3726c84ba658366f1a915496e168ca2c80da8baa"
+		"440"		"3800000004000000f92c600901001001b8010000fe0a67491a01a8c000000000e41c116964cc2c6901005a2100000100cb01000000000000401f0f6ef2b3a142c43e47595a1f790c56b578f0ea6e6d508f2a8f7cfdea9572ca19e799e0a728fd56eea774084c8cbb0381f39a81dea06e29348effb937135f4707c3a4b8551cc0dfe4352720edb300d9fc4409fe0fd9ec8283b34817b3dad3a2d41f53aa13b4ac540243916b8bc93716deecadf6df920bd574e1d83ebf8b6c"
+		"1628350"		"3200000004000000f92c600901001001bed81800fe0a67491a01a8c000000000e51c116965cc2c69010000000000000000005619f2acafc3a1094b2c2c3d5232a33e7fe454a3e98e3002f66c547b10dff46137e1f459190b956e6e6c867a4076baac80c8cb3a9785476191587bafd97095a12fbac74809e3701ec6ebb092b39b70f5eb89eaf70fd4df5eed09e0c79d5bfaeb47c7274b4e479b85b7c37e02537187a8afaa6c2f43bae8ef3d1e3444e0d0178a"
+		"459"		"3200000004000000f92c600901001001cb010000fe0a67491a01a8c0000000009d7911691d292d6901005a21000000000000c623f592ccf334125cd10c7f692f842ce0fafede289bb53383a1d2a30a77b91b2bad0bc12534296a7c3cda3430d904f828c11a0e023afd69823556382ca2e8ff0e5c74666f95389f7046f4fc71c3d17ecc14829137aa61e0f99e2a2560a6da69fd1f71c25ec78dde2ad58bd74af459e8300cdf4c9a96c2a5567ccfa13e139313"
+		"526870"		"3e00000004000000f92c600901001001160a0800fe0a67491a01a8c0000000001c6e12699c1d2e6901000aed01000200b0cc19000000165f300000000000728dac49dff3ee6f74c340dedc854df4bcdc01edd88913292c8734061df3d76f28f464e19eef0a53c4dcb36a2c9f293131c267e0794fd97d387016a7457cc9b5b1e7433c0d6fb8ce09c6e95e31a1a558c0491b4669412881e2cbb974cc4340c326ace0d3462030069d60621d66afaff857245ff47f9f11e18eab7dc024a89fd4"
+		"1493710"		"3200000004000000f92c600901001001ceca1600fe0a67491a01a8c0000000001d6e12699d1d2e6901000000000000000000793598093eea71af3b43d7aa9fcbd3cff46798403cdd90defda8df762f0bb9cba45e0759633918c614b40ed926aeaa09acad01a3a68a36f9ba52387e92924e32115adc3ee977cec22f66f33615751e24b5fa167673cc8c7e55ae61e61c60e216237c972a27e3544082aee0ce336fb96f749f79072d7a11ec6a1e05b9fd30f8b9"
+		"228980"		"3200000004000000f92c600901001001747e0300fe0a67491a01a8c0000000001c6e12699c1d2e6901000000000000000000b5bb03e59867c49135e95c254376a0ad7c09f8751f5f8b338686d126b006286e88589b4e19f3a7df4db0a7be27f151063d81b00e978a1b968d56fb90b5a5888d0605557c01706e5bcbba949787ead6aab725093bca6b1116aa6d39fd0d825dbc12fea251d010456e3e5a7b919d9c293d72e47feed5b3e2832adc0825f0164787"
+		"3170070"		"3200000004000000f92c600901001001165f3000fe0a67491a01a8c0000000001c6e12699c1d2e6901000aed010000000000d2a31ec8423ebc7ba6445d339c088cc71e1f5168abd3a6b505da101215402d9d7b15fe30ff42bfcfb5bdc19d1c20e1bab9331f4c8a106457b75a36d80b034a398a8937691e35244c4f193f54eb4970e32505e557cdb72a7c234649d1ad5f42dd71d8d495eb83803422d6540400b66c9e27cee37d0a6e24ad0d515fd79b58a2c0"
+		"240720"		"3200000004000000f92c60090100100150ac0300fe0a67491a01a8c00000000097ba1469176a306901003b11030000000000b7a28db250ce9b39592135e88b3747d8ae5d5148d9fbf5e5493a5425ee8389ac1fb1952ee673b9bc9f5c02a5543dd38291459227251a8caeecd1899039a9b866dd19de9cf56ed46b06c217bf99917c5a245d49bab19efdeb6167d38a28120918d86ae5b1b75a2efd2a570ad16bc0cdb9091690439210bf9896a04dd18ed8f627"
+		"1070560"		"3200000004000000f92c600901001001e0551000fe0a67491a01a8c00000000097ba1469176a3069010000000000000000005f26756327fb7bf4847b3a242d5d8c775c12c52e829aef2e832710079dc5bbd1ab69f411f872d2ba93ef540c4357a9c360f87645b76b350c16ba0174bc18c6c184170800b5b225fe01a29913da1f75b718547dc4efcbc8f1917c178b8b908769fb0321e26c00533978790cdb81c645bc5c9370180257665c24a8e9c1045830a4"
+		"1391110"		"3200000004000000f92c600901001001063a1500fe0a67491a01a8c00000000097ba1469176a3069010000000000000000008fac986791eab8953b4821a5ea9aa9041861a69751e6d1c9fffe48ad6007c2203e6492f8310614345d2f86e34482577862a129ab3d1d952c070613701cb7b04bbee32da81e3bb687deb91a81134811ee3e2d0b6df910e62ecba15d0a46e4ceec79b76f8469cd8e2985818b967bf1a55e7ea2b34a059d5d3fc8a0078ec64d54f8"
+		"250820"		"3800000004000000f92c600901001001c4d30300fe0a67491a01a8c0000000007cb90a69fc68266901000000000001009a97050000000000b86675d2cf9274bc55926596db0adc64194a097051c3c1a681ae59932a881acf8fb190b94b8590b34875be7a6cf7a115a819fa8b7551fb54f5f7f8f8f35b240cf24d85d57d2dd50ed67c424a8bc43a06fc2b0f4cb75e0f6dc34c1316e1f7de95de8932efc99934008866dd550c96799a9b7048684d792a644b921da5bf9e8bc5"
+		"632360"		"4400000004000000f92c60090100100128a60900fe0a67491a01a8c0000000002e6e0e69ae1d2a690100efa002000300580412000000d288180000003c3223000000000087633c66db0bb984cf79e28b0d331a98ee5dea3c6e3c6df3499b0a56eab096bc230295817e7d539069dd67a6e4e36a8c8de1a7859f3cc27ae817369737a8b7f99dc5688450c220b52d03cb7ad7c396a1692d47a46ce119e5157f399fe7e0d9bb5de33f2fd530f5ec37e0209af2be758c709220107f0658a2ba7b92cdd397964c"
+		"1607890"		"3200000004000000f92c600901001001d2881800fe0a67491a01a8c000000000cd7d0e694d2d2a69010088b3080000000000b813e1092f44c45d88e3711c36c5433813104a7782879a8557cbb203a0f598a381d4643a90fe1b78ade4b85f2dfd1cba63c3edb673008b820d9f67a6994d10c13cd4b8378351b8c67190ab043677ed81698d3122af1d59621e503ace6ccd74f37bd4e727caf6e6991ca1ed410b4e35eded36bf93723f133f984bc0420d3b0017"
+		"2306620"		"3200000004000000f92c6009010010013c322300fe0a67491a01a8c000000000cd7d0e694d2d2a69010031a20c0000000000d05cf01ed3f99100c9c5f0374fcf46aa08d6ea12f8675deb8488d46e580785bd87a292e3d8743018e48f94322ed0b3d6e0430c3f028e115534ea5824e545cfc738a50821e1a9204684ff8b9253bed7bcfe3420ff134e9beceacf681b158144bd9eb877c1adfad061d2246ca67118ba609c1ff44e66eb0fbf24837243888032ab"
+		"1229490"		"3200000004000000f92c600901001001b2c21200fe0a67491a01a8c000000000eda613696d562f6901001c8106000000000006a4ccaa7b7f17ee44a445632682ed760f7cce06f7f4a59fce3450be66ad919d3d7896bfd7744093f1322487e3489ed3386dad7709f6283037b2d9ebcceb7c5c0d9e1ad536dd357a93c51a852ef8d905de014483d43a454631e5117420c366de62fc906b84e355f0030d15073929242c677bdb9aa013a3d12edd3e6a25a4fc9c"
+		"2386720"		"3200000004000000f92c600901001001206b2400fe0a67491a01a8c00000000060551569e004316901002e1a0d00000000000fe167f6b86a8f24c522a18f6635b1c956b21c43d7e77a5bad90d87bbd00fcbc020e1320c96b2afea04602745ceb48b80e52c650fa46f0b74cc6e2488e4b43af1655176b0975973aea45d54932d0f0a9363d059ab4b7489fab8eb501cde6d233abf7e0349c28f844b9b0439c9583502888d1940ba16ea9e1ad96d87ad98c03d8"
+		"202970"		"3200000004000000f92c600901001001da180300fe0a67491a01a8c000000000803e166900ee316901008446000000000000085206d748c3cf1d12482328cbe7959b2c43a97703d4ab1bb878fc1a62689b2da3ffd5203fa849b74f54b62c2baaf5abc57640d8752a6683c499d44f288b5563b506aba15e23310b281200770bf3f49acd892a6f3002aa38d70fe7c1bf1241460e3d8875b20c43aab2f8de5dcb811708a82b26140a583738d6622db68b87aab7"
+	}
+	"AppInfoChangeNumber"		"32274457"
+	"CloudKey"		"010000005b514bf5a86c11f29c935f61bf2c19a4840403ca051eac8d503e100c58565c33c4d36b56"
+	"CloudKeyCRC"		"-1385887751"
+	"Software"
+	{
+		"Valve"
+		{
+			"Steam"
+			{
+				"apps"
+				{
+					"7"
+					{
+						"cloud"
+						{
+							"last_sync_state"		"synchronized"
+						}
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"70"
+					{
+						"LastPlayed"		"1700464901"
+						"Playtime"		"88"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"215"
+					{
+						"LastPlayed"		"1525017922"
+						"Playtime"		"1"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"220"
+					{
+						"LastPlayed"		"1577063767"
+						"Playtime"		"902"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"320"
+					{
+						"LastPlayed"		"1577507588"
+						"Playtime"		"156"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"380"
+					{
+						"LastPlayed"		"1577127352"
+						"Playtime"		"189"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"420"
+					{
+						"LastPlayed"		"1577143382"
+						"Playtime"		"267"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"440"
+					{
+						"LastPlayed"		"1762909884"
+						"Playtime2wks"		"962"
+						"Playtime"		"128308"
+						"cloud"
+						{
+							"last_sync_state"		"synchronized"
+						}
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command% -novid -nojoy -nosteamcontroller -nohltv -particles 1"
+						"autocloud"
+						{
+							"lastlaunch"		"1762903522"
+							"lastexit"		"1762909884"
+						}
+						"BadgeData"		"02000000080e"
+						"PlaytimeDisconnected"		"34"
+					}
+					"550"
+					{
+						"LastPlayed"		"1594001298"
+						"Playtime"		"1168"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"620"
+					{
+						"LastPlayed"		"1619824137"
+						"Playtime"		"6883"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"730"
+					{
+						"LastPlayed"		"1696475393"
+						"Playtime"		"21454"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1840"
+					{
+						"LastPlayed"		"1453508522"
+						"Playtime"		"5"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"4000"
+					{
+						"LastPlayed"		"1723525666"
+						"Playtime"		"9238"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"6860"
+					{
+						"LastPlayed"		"1573259693"
+						"Playtime"		"465"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"8190"
+					{
+						"LastPlayed"		"1494034944"
+						"Playtime"		"4099"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"12210"
+					{
+						"LastPlayed"		"1697221394"
+						"Playtime"		"3619"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"17390"
+					{
+						"LastPlayed"		"1496192771"
+						"Playtime"		"1273"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"17520"
+					{
+						"LastPlayed"		"1585369338"
+						"Playtime"		"776"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"21100"
+					{
+						"LastPlayed"		"1485996007"
+						"Playtime"		"517"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"35700"
+					{
+						"LastPlayed"		"1611196276"
+						"Playtime"		"254"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"49520"
+					{
+						"LastPlayed"		"1599513430"
+						"Playtime"		"3496"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"70600"
+					{
+						"LastPlayed"		"1543034845"
+						"Playtime"		"234"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"72850"
+					{
+						"LastPlayed"		"1479171109"
+						"Playtime"		"2707"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"105600"
+					{
+						"LastPlayed"		"1730181196"
+						"Playtime"		"5049"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"200170"
+					{
+						"LastPlayed"		"1717218056"
+						"Playtime"		"870"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"202355"
+					{
+						"LastPlayed"		"1618878791"
+						"Playtime"		"148"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"202480"
+					{
+						"LastPlayed"		"1453429148"
+						"Playtime"		"1"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"202970"
+					{
+						"LastPlayed"		"1763070042"
+						"Playtime"		"671"
+						"cloud"
+						{
+							"last_sync_state"		"synchronized"
+						}
+						"autocloud"
+						{
+							"lastlaunch"		"1763069686"
+							"lastexit"		"1763070042"
+						}
+						"BadgeData"		"02000000080e"
+						"Playtime2wks"		"3"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"202990"
+					{
+						"LastPlayed"		"1723269206"
+						"Playtime"		"1692"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"204360"
+					{
+						"LastPlayed"		"1549157464"
+						"Playtime"		"162"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"207140"
+					{
+						"LastPlayed"		"1717211983"
+						"Playtime"		"4321"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"207610"
+					{
+						"LastPlayed"		"1485058760"
+						"Playtime"		"461"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"211820"
+					{
+						"LastPlayed"		"1593473089"
+						"Playtime"		"720"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"212910"
+					{
+						"LastPlayed"		"1670552624"
+						"Playtime"		"289"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"218620"
+					{
+						"LastPlayed"		"1657508626"
+						"Playtime"		"2226"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"218680"
+					{
+						"LastPlayed"		"1470880469"
+						"Playtime"		"2067"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"219740"
+					{
+						"LastPlayed"		"1482723961"
+						"Playtime"		"220"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"220160"
+					{
+						"LastPlayed"		"1509832214"
+						"Playtime"		"3387"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"222880"
+					{
+						"LastPlayed"		"1460238527"
+						"Playtime"		"163"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"223710"
+					{
+						"LastPlayed"		"1486259244"
+						"Playtime"		"370"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"225540"
+					{
+						"LastPlayed"		"1697748791"
+						"Playtime"		"5485"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"230290"
+					{
+						"LastPlayed"		"1640473416"
+						"Playtime"		"1197"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"231350"
+					{
+						"LastPlayed"		"1570924593"
+						"Playtime"		"86"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"233720"
+					{
+						"LastPlayed"		"1599792897"
+						"Playtime"		"891"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"236390"
+					{
+						"LastPlayed"		"1469749735"
+						"Playtime"		"339"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"238320"
+					{
+						"LastPlayed"		"1666926210"
+						"Playtime"		"45"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"238460"
+					{
+						"LastPlayed"		"1504306503"
+						"Playtime"		"325"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"240720"
+					{
+						"LastPlayed"		"1762053776"
+						"Playtime"		"3180"
+						"BadgeData"		"02000000080e"
+						"Playtime2wks"		"23"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"242760"
+					{
+						"LastPlayed"		"1698040228"
+						"Playtime"		"2336"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"244850"
+					{
+						"LastPlayed"		"1447979677"
+						"Playtime"		"337"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"246840"
+					{
+						"LastPlayed"		"1672293687"
+						"Playtime"		"82"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"246900"
+					{
+						"LastPlayed"		"1684118218"
+						"Playtime"		"2424"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"250820"
+					{
+						"LastPlayed"		"1762311167"
+						"Playtime"		"10812"
+						"cloud"
+						{
+							"last_sync_state"		"synchronized"
+						}
+						"autocloud"
+						{
+							"lastlaunch"		"1762310575"
+							"lastexit"		"1762311167"
+						}
+						"BadgeData"		"02000000080e"
+						"Playtime2wks"		"9"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"250900"
+					{
+						"LastPlayed"		"1730350987"
+						"Playtime"		"347"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"252490"
+					{
+						"LastPlayed"		"1479264236"
+						"Playtime"		"5089"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"252950"
+					{
+						"LastPlayed"		"1754532792"
+						"Playtime"		"21331"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"255520"
+					{
+						"LastPlayed"		"1490553220"
+						"Playtime"		"136"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"255710"
+					{
+						"LastPlayed"		"1493340175"
+						"Playtime"		"124"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"259080"
+					{
+						"LastPlayed"		"1463882527"
+						"Playtime"		"674"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"261180"
+					{
+						"LastPlayed"		"1664579052"
+						"Playtime"		"933"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"263020"
+					{
+						"LastPlayed"		"1626737846"
+						"Playtime"		"43"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"265210"
+					{
+						"LastPlayed"		"1487615492"
+						"Playtime"		"862"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"268910"
+					{
+						"LastPlayed"		"1656644403"
+						"Playtime"		"723"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"270450"
+					{
+						"LastPlayed"		"1531110461"
+						"Playtime"		"100"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"274900"
+					{
+						"LastPlayed"		"1657857927"
+						"Playtime"		"1632"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"285820"
+					{
+						"LastPlayed"		"1490495589"
+						"Playtime"		"107"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"285900"
+					{
+						"LastPlayed"		"1632083804"
+						"Playtime"		"2501"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"286160"
+					{
+						"LastPlayed"		"1664580742"
+						"Playtime"		"2071"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"287700"
+					{
+						"LastPlayed"		"1641521792"
+						"Playtime"		"3584"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"291430"
+					{
+						"LastPlayed"		"1595045837"
+						"Playtime"		"449"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"291550"
+					{
+						"LastPlayed"		"1451875377"
+						"Playtime"		"119"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"301970"
+					{
+						"LastPlayed"		"1531592488"
+						"Playtime"		"154"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"302380"
+					{
+						"LastPlayed"		"1588888896"
+						"Playtime"		"935"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"304930"
+					{
+						"LastPlayed"		"1486269483"
+						"Playtime"		"847"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"311210"
+					{
+						"LastPlayed"		"1496591098"
+						"Playtime"		"2347"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"311340"
+					{
+						"LastPlayed"		"1627259072"
+						"Playtime"		"215"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"311690"
+					{
+						"LastPlayed"		"1726896290"
+						"Playtime"		"14"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"312530"
+					{
+						"LastPlayed"		"1672123193"
+						"Playtime"		"611"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"312660"
+					{
+						"LastPlayed"		"1759541372"
+						"Playtime"		"5607"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"317400"
+					{
+						"LastPlayed"		"1655339607"
+						"Playtime"		"255"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"319630"
+					{
+						"LastPlayed"		"1470014930"
+						"Playtime"		"159"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"322330"
+					{
+						"LastPlayed"		"1609137894"
+						"Playtime"		"1033"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"323850"
+					{
+						"LastPlayed"		"1589083646"
+						"Playtime"		"127"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"326460"
+					{
+						"LastPlayed"		"1690351027"
+						"Playtime"		"1882"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"327890"
+					{
+						"LastPlayed"		"1629326477"
+						"Playtime"		"1622"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"331670"
+					{
+						"LastPlayed"		"1672377643"
+						"Playtime"		"1"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"332570"
+					{
+						"LastPlayed"		"1531594839"
+						"Playtime"		"85"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"334230"
+					{
+						"LastPlayed"		"1601255822"
+						"Playtime"		"98"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"346110"
+					{
+						"LastPlayed"		"1679286359"
+						"Playtime"		"313"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"346900"
+					{
+						"LastPlayed"		"1541982168"
+						"Playtime"		"2779"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"354290"
+					{
+						"LastPlayed"		"1468000109"
+						"Playtime"		"339"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"359550"
+					{
+						"LastPlayed"		"1618027737"
+						"Playtime"		"9540"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"361420"
+					{
+						"LastPlayed"		"1757641552"
+						"Playtime"		"2900"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"367520"
+					{
+						"LastPlayed"		"1670184887"
+						"Playtime"		"1930"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"368000"
+					{
+						"LastPlayed"		"1557675639"
+						"Playtime"		"623"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"368730"
+					{
+						"LastPlayed"		"1487620150"
+						"Playtime"		"489"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"370100"
+					{
+						"LastPlayed"		"1460241909"
+						"Playtime"		"32"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"376870"
+					{
+						"LastPlayed"		"1468529835"
+						"Playtime"		"1443"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"381210"
+					{
+						"LastPlayed"		"1589670513"
+						"Playtime"		"142"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"386880"
+					{
+						"LastPlayed"		"1489285216"
+						"Playtime"		"62"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"386940"
+					{
+						"LastPlayed"		"1751605478"
+						"Playtime"		"5440"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"387290"
+					{
+						"LastPlayed"		"1598995689"
+						"Playtime"		"190"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"388090"
+					{
+						"LastPlayed"		"1480273785"
+						"Playtime"		"921"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"389570"
+					{
+						"LastPlayed"		"1453861754"
+						"Playtime"		"225"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"391750"
+					{
+						"LastPlayed"		"1447545237"
+						"Playtime"		"1"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"391780"
+					{
+						"LastPlayed"		"1448419889"
+						"Playtime"		"28"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"400040"
+					{
+						"LastPlayed"		"1626805057"
+						"Playtime"		"85"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"413150"
+					{
+						"LastPlayed"		"1742332566"
+						"Playtime"		"10037"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"417860"
+					{
+						"LastPlayed"		"1465411294"
+						"Playtime"		"160"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"427520"
+					{
+						"LastPlayed"		"1720600607"
+						"Playtime"		"6758"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"429330"
+					{
+						"LastPlayed"		"1531060757"
+						"Playtime"		"59"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"431240"
+					{
+						"LastPlayed"		"1665381661"
+						"Playtime"		"351"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"431960"
+					{
+						"LastPlayed"		"1761438999"
+						"Playtime"		"13285"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"434170"
+					{
+						"LastPlayed"		"1672381774"
+						"Playtime"		"43"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"434570"
+					{
+						"LastPlayed"		"1479560952"
+						"Playtime"		"195"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"437920"
+					{
+						"LastPlayed"		"1703360131"
+						"Playtime"		"2438"
+						"PlaytimeDisconnected"		"12"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"442070"
+					{
+						"LastPlayed"		"1574561195"
+						"Playtime"		"764"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"444090"
+					{
+						"LastPlayed"		"1484368386"
+						"Playtime"		"61"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"448080"
+					{
+						"LastPlayed"		"1656093290"
+						"Playtime"		"149"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"450390"
+					{
+						"LastPlayed"		"1460161397"
+						"Playtime"		"1"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"470220"
+					{
+						"LastPlayed"		"1665374519"
+						"Playtime"		"813"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"477160"
+					{
+						"LastPlayed"		"1661220899"
+						"Playtime"		"656"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"489830"
+					{
+						"LastPlayed"		"1656458878"
+						"Playtime"		"1167"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"493520"
+					{
+						"LastPlayed"		"1763004843"
+						"Playtime"		"3342"
+						"Playtime2wks"		"262"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"504230"
+					{
+						"LastPlayed"		"1738209514"
+						"Playtime"		"3891"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"526870"
+					{
+						"LastPlayed"		"1761848523"
+						"Playtime"		"24213"
+						"cloud"
+						{
+							"last_sync_state"		"synchronized"
+						}
+						"autocloud"
+						{
+							"lastlaunch"		"1761847552"
+							"lastexit"		"1761848523"
+						}
+						"BadgeData"		"02000000080e"
+						"PlaytimeDisconnected"		"13"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"538550"
+					{
+						"LastPlayed"		"1573349147"
+						"Playtime"		"18"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"546560"
+					{
+						"LastPlayed"		"1720391388"
+						"Playtime"		"1812"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"548430"
+					{
+						"LastPlayed"		"1692469507"
+						"Playtime"		"1299"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"553310"
+					{
+						"LastPlayed"		"1723021197"
+						"Playtime"		"670"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"571740"
+					{
+						"LastPlayed"		"1751694651"
+						"Playtime"		"4633"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"578080"
+					{
+						"LastPlayed"		"1591474135"
+						"Playtime"		"58"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"584400"
+					{
+						"LastPlayed"		"1660682316"
+						"Playtime"		"39"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"617830"
+					{
+						"LastPlayed"		"1640718617"
+						"Playtime"		"135"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"620980"
+					{
+						"LastPlayed"		"1641109707"
+						"Playtime"		"824"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"632360"
+					{
+						"LastPlayed"		"1763232503"
+						"Playtime"		"27907"
+						"632360_eula_0"		"1"
+						"cloud"
+						{
+							"last_sync_state"		"changeslocally"
+						}
+						"autocloud"
+						{
+							"lastlaunch"		"1763232442"
+							"lastexit"		"1763232504"
+						}
+						"BadgeData"		"02000000080e"
+						"Playtime2wks"		"179"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+						"PlaytimeDisconnected"		"3"
+					}
+					"648800"
+					{
+						"LastPlayed"		"1674893053"
+						"Playtime"		"1958"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"649780"
+					{
+						"LastPlayed"		"1535673401"
+						"Playtime"		"33"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"658920"
+					{
+						"LastPlayed"		"1733285063"
+						"Playtime"		"979"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"674940"
+					{
+						"LastPlayed"		"1703703214"
+						"Playtime"		"7534"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"677620"
+					{
+						"LastPlayed"		"1647973471"
+						"Playtime"		"2044"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"688130"
+					{
+						"LastPlayed"		"1674180980"
+						"Playtime"		"160"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"690040"
+					{
+						"LastPlayed"		"1675566399"
+						"Playtime"		"230"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"692890"
+					{
+						"LastPlayed"		"1721716734"
+						"Playtime"		"74"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"714010"
+					{
+						"LastPlayed"		"1605502419"
+						"Playtime"		"157"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"739630"
+					{
+						"LastPlayed"		"1688445501"
+						"Playtime"		"3923"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"774461"
+					{
+						"LastPlayed"		"1672379180"
+						"Playtime"		"25"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"824270"
+					{
+						"LastPlayed"		"1634527383"
+						"Playtime"		"15"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"861540"
+					{
+						"LastPlayed"		"1623562978"
+						"Playtime"		"80"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"880940"
+					{
+						"LastPlayed"		"1636859334"
+						"Playtime"		"563"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"881100"
+					{
+						"LastPlayed"		"1644109443"
+						"Playtime"		"405"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"892970"
+					{
+						"LastPlayed"		"1705205250"
+						"Playtime"		"6591"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"897450"
+					{
+						"LastPlayed"		"1603842133"
+						"Playtime"		"521"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"905340"
+					{
+						"LastPlayed"		"1692078961"
+						"Playtime"		"986"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"934840"
+					{
+						"LastPlayed"		"1608431328"
+						"Playtime"		"1719"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"945360"
+					{
+						"LastPlayed"		"1597290986"
+						"Playtime"		"446"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"976730"
+					{
+						"LastPlayed"		"1750210432"
+						"Playtime"		"253"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"996580"
+					{
+						"LastPlayed"		"1675393966"
+						"Playtime"		"2237"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"999860"
+					{
+						"LastPlayed"		"1598205882"
+						"Playtime"		"16"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1048100"
+					{
+						"LastPlayed"		"1589670519"
+						"Playtime"		"87"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1091500"
+					{
+						"LastPlayed"		"1722836687"
+						"Playtime"		"1420"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1123720"
+					{
+						"LastPlayed"		"1629857779"
+						"Playtime"		"34"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1128810"
+					{
+						"LastPlayed"		"1619401942"
+						"Playtime"		"22"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1130410"
+					{
+						"LastPlayed"		"1695761580"
+						"Playtime"		"983"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1139900"
+					{
+						"LastPlayed"		"1639349175"
+						"Playtime"		"603"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1229490"
+					{
+						"LastPlayed"		"1763232431"
+						"Playtime"		"3134"
+						"cloud"
+						{
+							"last_sync_state"		"changeslocally"
+						}
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+						"autocloud"
+						{
+							"lastlaunch"		"1763232388"
+							"lastexit"		"1763232432"
+						}
+						"BadgeData"		"02000000080e"
+						"Playtime2wks"		"27"
+					}
+					"1230410"
+					{
+						"LastPlayed"		"1630195216"
+						"Playtime"		"45"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1237970"
+					{
+						"LastPlayed"		"1704258733"
+						"Playtime"		"19358"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1240440"
+					{
+						"LastPlayed"		"1657077877"
+						"Playtime"		"1665"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1255980"
+					{
+						"LastPlayed"		"1624753473"
+						"Playtime"		"339"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1260320"
+					{
+						"LastPlayed"		"1751603579"
+						"Playtime"		"7152"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1281930"
+					{
+						"LastPlayed"		"1625009543"
+						"Playtime"		"635"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1285670"
+					{
+						"LastPlayed"		"1673542384"
+						"Playtime"		"404"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1301350"
+					{
+						"LastPlayed"		"1602449231"
+						"Playtime"		"365"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1307970"
+					{
+						"LastPlayed"		"1632451457"
+						"Playtime"		"66"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1311980"
+					{
+						"LastPlayed"		"1602384701"
+						"Playtime"		"99"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1337520"
+					{
+						"LastPlayed"		"1700553087"
+						"Playtime"		"87"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1401390"
+					{
+						"LastPlayed"		"1695012027"
+						"Playtime"		"1522"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1422450"
+					{
+						"LastPlayed"		"1723682885"
+						"Playtime"		"64"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1446780"
+					{
+						"LastPlayed"		"1719538502"
+						"Playtime"		"323"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1485080"
+					{
+						"LastPlayed"		"1658798963"
+						"Playtime"		"180"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1509960"
+					{
+						"LastPlayed"		"1630463837"
+						"Playtime"		"167"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1533420"
+					{
+						"LastPlayed"		"1660240411"
+						"Playtime"		"2427"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1552350"
+					{
+						"LastPlayed"		"1661314200"
+						"Playtime"		"107"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1557740"
+					{
+						"LastPlayed"		"1649544525"
+						"Playtime"		"91"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1620690"
+					{
+						"LastPlayed"		"1623287929"
+						"Playtime"		"11"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1638720"
+					{
+						"LastPlayed"		"1634257481"
+						"Playtime"		"670"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1730590"
+					{
+						"LastPlayed"		"1681189317"
+						"Playtime"		"542"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1782210"
+					{
+						"LastPlayed"		"1640925217"
+						"Playtime"		"361"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1812820"
+					{
+						"LastPlayed"		"1690423975"
+						"Playtime"		"1338"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1818750"
+					{
+						"LastPlayed"		"1659069791"
+						"Playtime"		"26"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1836450"
+					{
+						"LastPlayed"		"1709340280"
+						"Playtime"		"47"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1953290"
+					{
+						"LastPlayed"		"1661467528"
+						"Playtime"		"24"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1966720"
+					{
+						"LastPlayed"		"1703736168"
+						"Playtime"		"609"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"2021910"
+					{
+						"LastPlayed"		"1670219863"
+						"Playtime"		"22"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"2187230"
+					{
+						"LastPlayed"		"1721015841"
+						"Playtime"		"229"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"2225070"
+					{
+						"LastPlayed"		"1685924251"
+						"Playtime"		"163"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"2386720"
+					{
+						"LastPlayed"		"1763011356"
+						"Playtime"		"504"
+						"cloud"
+						{
+							"last_sync_state"		"synchronized"
+						}
+						"autocloud"
+						{
+							"lastlaunch"		"1763005862"
+							"lastexit"		"1763011356"
+						}
+						"BadgeData"		"02000000080e"
+						"Playtime2wks"		"91"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"2567870"
+					{
+						"LastPlayed"		"1721703366"
+						"Playtime"		"342"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"2835570"
+					{
+						"LastPlayed"		"1732088526"
+						"Playtime"		"66"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"2881650"
+					{
+						"LastPlayed"		"1750483771"
+						"Playtime"		"490"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"3187030"
+					{
+						"LastPlayed"		"1758751505"
+						"Playtime"		"12287"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"3527290"
+					{
+						"LastPlayed"		"1755751607"
+						"Playtime"		"1573"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"3716600"
+					{
+						"LastPlayed"		"1757645246"
+						"Playtime"		"51"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"760"
+					{
+						"cloud"
+						{
+							"quota_bytes"		"20000000000"
+							"quota_files"		"50000"
+							"used_bytes"		"665154"
+							"used_files"		"6"
+						}
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"2371090"
+					{
+						"cloud"
+						{
+							"last_sync_state"		"synchronized"
+						}
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1628350"
+					{
+						"LastPlayed"		"1761808448"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1493710"
+					{
+						"LastPlayed"		"1761847349"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1070560"
+					{
+						"LastPlayed"		"1762052084"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"1391110"
+					{
+						"LastPlayed"		"1762052335"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+					"0"
+					{
+						"Playtime2wks"		"2"
+						"Playtime"		"2"
+						"LaunchOptions"		"OBS_VKCAPTURE=1 game-performance djn-obs-wrapper mangohud %command%"
+					}
+				}
+				"LastPlayedTimesSyncTime"		"1763228500"
+				"PlayerLevel"		"14"
+				"ShaderCacheManager"
+				{
+					"LastSeenBackendHitCacheGeneration"		"4"
+				}
+			}
+		}
+	}
+	"CloudManager"
+	{
+		"HintAppsToPreload"		""
+	}
+	"WebStorage"
+	{
+		"SteamVoiceSettings_157297913"		"{\"inputGain\":1,\"outputGain\":1,\"noiseGateLevel\":2,\"noiseCancellation\":true,\"echoCancellation\":true,\"autoGainControl\":true,\"selectedMic\":\"default\",\"selectedOutput\":\"default\",\"pttSoundsEnabled\":true,\"hasResetOpenMicHotKey\":true,\"useSteamAudioSpatialization\":false}"
+		"CachedNotificationPreferences"		"[{\"notification_type\":2,\"notification_targets\":11},{\"notification_type\":3,\"notification_targets\":1},{\"notification_type\":4,\"notification_targets\":0},{\"notification_type\":5,\"notification_targets\":11},{\"notification_type\":6,\"notification_targets\":11},{\"notification_type\":8,\"notification_targets\":3},{\"notification_type\":9,\"notification_targets\":11},{\"notification_type\":11,\"notification_targets\":3},{\"notification_type\":12,\"notification_targets\":11},{\"notification_type\":15,\"notification_targets\":11},{\"notification_type\":16,\"notification_targets\":11},{\"notification_type\":17,\"notification_targets\":11},{\"notification_type\":18,\"notification_targets\":11},{\"notification_type\":19,\"notification_targets\":11},{\"notification_type\":20,\"notification_targets\":11},{\"notification_type\":21,\"notification_targets\":11},{\"notification_type\":22,\"notification_targets\":11},{\"notification_type\":28,\"notification_targets\":1}]"
+		"CachedCommunityPreferences"		"{\"bParenthesizeNicknames\":false,\"eTextFilterSetting\":3,\"bTextFilterIgnoreFriends\":true,\"content_descriptor_preferences\":{\"content_descriptors_to_exclude\":[{\"content_descriptorid\":1},{\"content_descriptorid\":3},{\"content_descriptorid\":4}]}}"
+		"CachedStorePreferences"		"{\"eReviewScorePreference\":1,\"content_descriptor_preferences\":{\"content_descriptors_to_exclude\":[]},\"provide_deck_feedback\":0}"
+		"CTextFilterStore_TextFilterPreferences_157297913"		"{\"eTextFilterSetting\":3,\"bIgnoreFriends\":true}"
+		"CTextFilterStore_TextFilterWords_157297913"		"KDEpeyJ0ZXh0X2ZpbHRlcl9jdXN0b21fYmFubmVkX3dvcmRzIjpbXSwidGV4dF9maWx0ZXJfY3VzdG9tX2NsZWFuX3dvcmRzIjpbXX0="
+		"CTextFilterStore_strBannedPattern_157297913"		"KDEp"
+		"CTextFilterStore_strCleanPattern_157297913"		"KDEpXihcYihzdGFyZG9jayBjb21tdW5pdHkgYXNzaXN0YW50fGhvbW8gc2FwaWVucyBzYXBpZW5zfHRoZSBzZXh5IGNoaW5hbWFufGZhayhlZHxlcnM/fGluZyl8a29tcGV0ZW56dGVhbXzmtL7pgIHlkZh8cGluZWdyb3ZlfHBhcGF0cm9vbnxuXC5lXC5pZ1wuZVwufGZ1a3VzaGltYXxzbmlnZ2VyfG5pZSBnZWV8ZnVrdW9rYXxmdWNoc2lhfGZ1Y2hpYW58Y29ja1wubGl8cGh1a2V0fG5pZ2dsZXxmdXhpdXN8ZnVjdXJvfG5pZWdvfG5pZWJvfG5pZWJhfG5laWdlfG5lZ2d5fG5lYmJ5fGZ1eGlzfGN3ZmFnfDE0ODg4fHB1Ymd8bmlieXxuZWJ1fG5lYm98ZnVrdXxmdWtpfGZha3R8ZzI0fGZjcnxcdypmdmNodm9cdyopXGIpJA=="
+		"LocalizedTagNames2_english"		"{\"version_hash\":\"274331868\",\"tags\":[{\"tagid\":9,\"name\":\"Strategy\"},{\"tagid\":19,\"name\":\"Action\"},{\"tagid\":21,\"name\":\"Adventure\"},{\"tagid\":84,\"name\":\"Design & Illustration\"},{\"tagid\":87,\"name\":\"Utilities\"},{\"tagid\":113,\"name\":\"Free to Play\"},{\"tagid\":122,\"name\":\"RPG\"},{\"tagid\":128,\"name\":\"Massively Multiplayer\"},{\"tagid\":492,\"name\":\"Indie\"},{\"tagid\":493,\"name\":\"Early Access\"},{\"tagid\":597,\"name\":\"Casual\"},{\"tagid\":599,\"name\":\"Simulation\"},{\"tagid\":699,\"name\":\"Racing\"},{\"tagid\":701,\"name\":\"Sports\"},{\"tagid\":784,\"name\":\"Video Production\"},{\"tagid\":809,\"name\":\"Photo Editing\"},{\"tagid\":872,\"name\":\"Animation & Modeling\"},{\"tagid\":1027,\"name\":\"Audio Production\"},{\"tagid\":1036,\"name\":\"Education\"},{\"tagid\":1038,\"name\":\"Web Publishing\"},{\"tagid\":1445,\"name\":\"Software Training\"},{\"tagid\":1616,\"name\":\"Trains\"},{\"tagid\":1621,\"name\":\"Music\"},{\"tagid\":1625,\"name\":\"Platformer\"},{\"tagid\":1628,\"name\":\"Metroidvania\"},{\"tagid\":1638,\"name\":\"Dog\"},{\"tagid\":1643,\"name\":\"Building\"},{\"tagid\":1644,\"name\":\"Driving\"},{\"tagid\":1645,\"name\":\"Tower Defense\"},{\"tagid\":1646,\"name\":\"Hack and Slash\"},{\"tagid\":1647,\"name\":\"Western\"},{\"tagid\":1649,\"name\":\"GameMaker\"},{\"tagid\":1651,\"name\":\"Satire\"},{\"tagid\":1654,\"name\":\"Relaxing\"},{\"tagid\":1659,\"name\":\"Zombies\"},{\"tagid\":1662,\"name\":\"Survival\"},{\"tagid\":1663,\"name\":\"FPS\"},{\"tagid\":1664,\"name\":\"Puzzle\"},{\"tagid\":1665,\"name\":\"Match 3\"},{\"tagid\":1666,\"name\":\"Card Game\"},{\"tagid\":1667,\"name\":\"Horror\"},{\"tagid\":1669,\"name\":\"Moddable\"},{\"tagid\":1670,\"name\":\"4X\"},{\"tagid\":1671,\"name\":\"Superhero\"},{\"tagid\":1673,\"name\":\"Aliens\"},{\"tagid\":1674,\"name\":\"Typing\"},{\"tagid\":1676,\"name\":\"RTS\"},{\"tagid\":1677,\"name\":\"Turn-Based\"},{\"tagid\":1678,\"name\":\"War\"},{\"tagid\":1680,\"name\":\"Heist\"},{\"tagid\":1681,\"name\":\"Pirates\"},{\"tagid\":1684,\"name\":\"Fantasy\"},{\"tagid\":1685,\"name\":\"Co-op\"},{\"tagid\":1687,\"name\":\"Stealth\"},{\"tagid\":1688,\"name\":\"Ninja\"},{\"tagid\":1693,\"name\":\"Classic\"},{\"tagid\":1695,\"name\":\"Open World\"},{\"tagid\":1697,\"name\":\"Third Person\"},{\"tagid\":1698,\"name\":\"Point & Click\"},{\"tagid\":1702,\"name\":\"Crafting\"},{\"tagid\":1708,\"name\":\"Tactical\"},{\"tagid\":1710,\"name\":\"Surreal\"},{\"tagid\":1714,\"name\":\"Psychedelic\"},{\"tagid\":1716,\"name\":\"Roguelike\"},{\"tagid\":1717,\"name\":\"Hex Grid\"},{\"tagid\":1718,\"name\":\"MOBA\"},{\"tagid\":1719,\"name\":\"Comedy\"},{\"tagid\":1720,\"name\":\"Dungeon Crawler\"},{\"tagid\":1721,\"name\":\"Psychological Horror\"},{\"tagid\":1723,\"name\":\"Action RTS\"},{\"tagid\":1730,\"name\":\"Sokoban\"},{\"tagid\":1732,\"name\":\"Voxel\"},{\"tagid\":1733,\"name\":\"Unforgiving\"},{\"tagid\":1734,\"name\":\"Fast-Paced\"},{\"tagid\":1736,\"name\":\"LEGO\"},{\"tagid\":1738,\"name\":\"Hidden Object\"},{\"tagid\":1741,\"name\":\"Turn-Based Strategy\"},{\"tagid\":1742,\"name\":\"Story Rich\"},{\"tagid\":1743,\"name\":\"Fighting\"},{\"tagid\":1746,\"name\":\"Basketball\"},{\"tagid\":1751,\"name\":\"Comic Book\"},{\"tagid\":1752,\"name\":\"Rhythm\"},{\"tagid\":1753,\"name\":\"Skateboarding\"},{\"tagid\":1754,\"name\":\"MMORPG\"},{\"tagid\":1755,\"name\":\"Space\"},{\"tagid\":1756,\"name\":\"Great Soundtrack\"},{\"tagid\":1759,\"name\":\"Perma Death\"},{\"tagid\":1770,\"name\":\"Board Game\"},{\"tagid\":1773,\"name\":\"Arcade\"},{\"tagid\":1774,\"name\":\"Shooter\"},{\"tagid\":1775,\"name\":\"PvP\"},{\"tagid\":1777,\"name\":\"Steampunk\"},{\"tagid\":3796,\"name\":\"Based On A Novel\"},{\"tagid\":3798,\"name\":\"Side Scroller\"},{\"tagid\":3799,\"name\":\"Visual Novel\"},{\"tagid\":3810,\"name\":\"Sandbox\"},{\"tagid\":3813,\"name\":\"Real Time Tactics\"},{\"tagid\":3814,\"name\":\"Third-Person Shooter\"},{\"tagid\":3834,\"name\":\"Exploration\"},{\"tagid\":3835,\"name\":\"Post-apocalyptic\"},{\"tagid\":3839,\"name\":\"First-Person\"},{\"tagid\":3841,\"name\":\"Local Co-Op\"},{\"tagid\":3843,\"name\":\"Online Co-Op\"},{\"tagid\":3854,\"name\":\"Lore-Rich\"},{\"tagid\":3859,\"name\":\"Multiplayer\"},{\"tagid\":3871,\"name\":\"2D\"},{\"tagid\":3877,\"name\":\"Precision Platformer\"},{\"tagid\":3878,\"name\":\"Competitive\"},{\"tagid\":3916,\"name\":\"Old School\"},{\"tagid\":3920,\"name\":\"Cooking\"},{\"tagid\":3934,\"name\":\"Immersive\"},{\"tagid\":3942,\"name\":\"Sci-fi\"},{\"tagid\":3952,\"name\":\"Gothic\"},{\"tagid\":3954,\"name\":\"Rail Shooter\"},{\"tagid\":3955,\"name\":\"Character Action Game\"},{\"tagid\":3959,\"name\":\"Roguelite\"},{\"tagid\":3964,\"name\":\"Pixel Graphics\"},{\"tagid\":3965,\"name\":\"Epic\"},{\"tagid\":3968,\"name\":\"Physics\"},{\"tagid\":3978,\"name\":\"Survival Horror\"},{\"tagid\":3987,\"name\":\"Historical\"},{\"tagid\":3993,\"name\":\"Combat\"},{\"tagid\":4004,\"name\":\"Retro\"},{\"tagid\":4018,\"name\":\"Vampire\"},{\"tagid\":4026,\"name\":\"Difficult\"},{\"tagid\":4036,\"name\":\"Parkour\"},{\"tagid\":4046,\"name\":\"Dragons\"},{\"tagid\":4057,\"name\":\"Magic\"},{\"tagid\":4064,\"name\":\"Thriller\"},{\"tagid\":4085,\"name\":\"Anime\"},{\"tagid\":4094,\"name\":\"Minimalist\"},{\"tagid\":4102,\"name\":\"Combat Racing\"},{\"tagid\":4106,\"name\":\"Action-Adventure\"},{\"tagid\":4115,\"name\":\"Cyberpunk\"},{\"tagid\":4136,\"name\":\"Funny\"},{\"tagid\":4137,\"name\":\"Transhumanism\"},{\"tagid\":4145,\"name\":\"Cinematic\"},{\"tagid\":4150,\"name\":\"World War II\"},{\"tagid\":4155,\"name\":\"Class-Based\"},{\"tagid\":4158,\"name\":\"Beat 'em up\"},{\"tagid\":4161,\"name\":\"Real-Time\"},{\"tagid\":4162,\"name\":\"Kids\"},{\"tagid\":4166,\"name\":\"Atmospheric\"},{\"tagid\":4168,\"name\":\"Military\"},{\"tagid\":4172,\"name\":\"Medieval\"},{\"tagid\":4175,\"name\":\"Realistic\"},{\"tagid\":4182,\"name\":\"Singleplayer\"},{\"tagid\":4184,\"name\":\"Chess\"},{\"tagid\":4190,\"name\":\"Addictive\"},{\"tagid\":4191,\"name\":\"3D\"},{\"tagid\":4195,\"name\":\"Cartoony\"},{\"tagid\":4202,\"name\":\"Trading\"},{\"tagid\":4231,\"name\":\"Action RPG\"},{\"tagid\":4234,\"name\":\"Short\"},{\"tagid\":4236,\"name\":\"Loot\"},{\"tagid\":4242,\"name\":\"Episodic\"},{\"tagid\":4252,\"name\":\"Stylized\"},{\"tagid\":4255,\"name\":\"Shoot 'Em Up\"},{\"tagid\":4291,\"name\":\"Spaceships\"},{\"tagid\":4295,\"name\":\"Futuristic\"},{\"tagid\":4305,\"name\":\"Colorful\"},{\"tagid\":4325,\"name\":\"Turn-Based Combat\"},{\"tagid\":4328,\"name\":\"City Builder\"},{\"tagid\":4342,\"name\":\"Dark\"},{\"tagid\":4345,\"name\":\"Gore\"},{\"tagid\":4364,\"name\":\"Grand Strategy\"},{\"tagid\":4376,\"name\":\"Assassin\"},{\"tagid\":4400,\"name\":\"Abstract\"},{\"tagid\":4434,\"name\":\"JRPG\"},{\"tagid\":4474,\"name\":\"CRPG\"},{\"tagid\":4486,\"name\":\"Choose Your Own Adventure\"},{\"tagid\":4508,\"name\":\"Co-op Campaign\"},{\"tagid\":4520,\"name\":\"Farming\"},{\"tagid\":4559,\"name\":\"Quick-Time Events\"},{\"tagid\":4562,\"name\":\"Cartoon\"},{\"tagid\":4598,\"name\":\"Alternate History\"},{\"tagid\":4604,\"name\":\"Dark Fantasy\"},{\"tagid\":4608,\"name\":\"Swordplay\"},{\"tagid\":4637,\"name\":\"Top-Down Shooter\"},{\"tagid\":4667,\"name\":\"Violent\"},{\"tagid\":4684,\"name\":\"Wargame\"},{\"tagid\":4695,\"name\":\"Economy\"},{\"tagid\":4700,\"name\":\"Movie\"},{\"tagid\":4711,\"name\":\"Replay Value\"},{\"tagid\":4726,\"name\":\"Cute\"},{\"tagid\":4736,\"name\":\"2D Fighter\"},{\"tagid\":4747,\"name\":\"Character Customization\"},{\"tagid\":4754,\"name\":\"Politics\"},{\"tagid\":4758,\"name\":\"Twin Stick Shooter\"},{\"tagid\":4777,\"name\":\"Spectacle fighter\"},{\"tagid\":4791,\"name\":\"Top-Down\"},{\"tagid\":4821,\"name\":\"Mechs\"},{\"tagid\":4835,\"name\":\"6DOF\"},{\"tagid\":4840,\"name\":\"4 Player Local\"},{\"tagid\":4845,\"name\":\"Capitalism\"},{\"tagid\":4853,\"name\":\"Political\"},{\"tagid\":4878,\"name\":\"Parody \"},{\"tagid\":4885,\"name\":\"Bullet Hell\"},{\"tagid\":4947,\"name\":\"Romance\"},{\"tagid\":4975,\"name\":\"2.5D\"},{\"tagid\":4994,\"name\":\"Naval Combat\"},{\"tagid\":5030,\"name\":\"Dystopian \"},{\"tagid\":5055,\"name\":\"eSports\"},{\"tagid\":5094,\"name\":\"Narration\"},{\"tagid\":5125,\"name\":\"Procedural Generation\"},{\"tagid\":5153,\"name\":\"Kickstarter\"},{\"tagid\":5154,\"name\":\"Score Attack\"},{\"tagid\":5160,\"name\":\"Dinosaurs\"},{\"tagid\":5179,\"name\":\"Cold War\"},{\"tagid\":5186,\"name\":\"Psychological\"},{\"tagid\":5228,\"name\":\"Blood\"},{\"tagid\":5230,\"name\":\"Sequel\"},{\"tagid\":5300,\"name\":\"God Game\"},{\"tagid\":5310,\"name\":\"Games Workshop\"},{\"tagid\":5348,\"name\":\"Mod\"},{\"tagid\":5350,\"name\":\"Family Friendly\"},{\"tagid\":5363,\"name\":\"Destruction\"},{\"tagid\":5372,\"name\":\"Conspiracy\"},{\"tagid\":5379,\"name\":\"2D Platformer\"},{\"tagid\":5382,\"name\":\"World War I\"},{\"tagid\":5390,\"name\":\"Time Attack\"},{\"tagid\":5395,\"name\":\"3D Platformer\"},{\"tagid\":5407,\"name\":\"Benchmark\"},{\"tagid\":5411,\"name\":\"Beautiful\"},{\"tagid\":5432,\"name\":\"Programming\"},{\"tagid\":5502,\"name\":\"Hacking\"},{\"tagid\":5537,\"name\":\"Puzzle Platformer\"},{\"tagid\":5547,\"name\":\"Arena Shooter\"},{\"tagid\":5577,\"name\":\"RPGMaker\"},{\"tagid\":5608,\"name\":\"Emotional\"},{\"tagid\":5611,\"name\":\"Mature\"},{\"tagid\":5613,\"name\":\"Detective\"},{\"tagid\":5652,\"name\":\"Collectathon\"},{\"tagid\":5673,\"name\":\"Modern\"},{\"tagid\":5708,\"name\":\"Remake\"},{\"tagid\":5711,\"name\":\"Team-Based\"},{\"tagid\":5716,\"name\":\"Mystery\"},{\"tagid\":5727,\"name\":\"Baseball\"},{\"tagid\":5752,\"name\":\"Robots\"},{\"tagid\":5765,\"name\":\"Gun Customization\"},{\"tagid\":5794,\"name\":\"Science\"},{\"tagid\":5796,\"name\":\"Bullet Time\"},{\"tagid\":5851,\"name\":\"Isometric\"},{\"tagid\":5900,\"name\":\"Walking Simulator\"},{\"tagid\":5914,\"name\":\"Tennis\"},{\"tagid\":5923,\"name\":\"Dark Humor\"},{\"tagid\":5941,\"name\":\"Reboot\"},{\"tagid\":5981,\"name\":\"Mining\"},{\"tagid\":5984,\"name\":\"Drama\"},{\"tagid\":6041,\"name\":\"Horses\"},{\"tagid\":6052,\"name\":\"Noir\"},{\"tagid\":6129,\"name\":\"Logic\"},{\"tagid\":6214,\"name\":\"Birds\"},{\"tagid\":6276,\"name\":\"Inventory Management\"},{\"tagid\":6310,\"name\":\"Diplomacy\"},{\"tagid\":6378,\"name\":\"Crime\"},{\"tagid\":6426,\"name\":\"Choices Matter\"},{\"tagid\":6506,\"name\":\"3D Fighter\"},{\"tagid\":6621,\"name\":\"Pinball\"},{\"tagid\":6625,\"name\":\"Time Manipulation\"},{\"tagid\":6650,\"name\":\"Nudity\"},{\"tagid\":6691,\"name\":\"1990's\"},{\"tagid\":6702,\"name\":\"Mars\"},{\"tagid\":6730,\"name\":\"PvE\"},{\"tagid\":6815,\"name\":\"Hand-drawn\"},{\"tagid\":6869,\"name\":\"Nonlinear\"},{\"tagid\":6910,\"name\":\"Naval\"},{\"tagid\":6915,\"name\":\"Martial Arts\"},{\"tagid\":6948,\"name\":\"Rome\"},{\"tagid\":6971,\"name\":\"Multiple Endings\"},{\"tagid\":7038,\"name\":\"Golf\"},{\"tagid\":7107,\"name\":\"Real-Time with Pause\"},{\"tagid\":7108,\"name\":\"Party\"},{\"tagid\":7113,\"name\":\"Crowdfunded\"},{\"tagid\":7178,\"name\":\"Party Game\"},{\"tagid\":7208,\"name\":\"Female Protagonist\"},{\"tagid\":7250,\"name\":\"Linear\"},{\"tagid\":7309,\"name\":\"Skiing\"},{\"tagid\":7328,\"name\":\"Bowling\"},{\"tagid\":7332,\"name\":\"Base Building\"},{\"tagid\":7368,\"name\":\"Local Multiplayer\"},{\"tagid\":7423,\"name\":\"Sniper\"},{\"tagid\":7432,\"name\":\"Lovecraftian\"},{\"tagid\":7478,\"name\":\"Illuminati\"},{\"tagid\":7481,\"name\":\"Controller\"},{\"tagid\":7556,\"name\":\"Dice\"},{\"tagid\":7569,\"name\":\"Grid-Based Movement\"},{\"tagid\":7622,\"name\":\"Offroad\"},{\"tagid\":7702,\"name\":\"Narrative\"},{\"tagid\":7743,\"name\":\"1980s\"},{\"tagid\":7782,\"name\":\"Cult Classic\"},{\"tagid\":7918,\"name\":\"Dwarf\"},{\"tagid\":7926,\"name\":\"Artificial Intelligence\"},{\"tagid\":7948,\"name\":\"Soundtrack\"},{\"tagid\":8013,\"name\":\"Software\"},{\"tagid\":8075,\"name\":\"TrackIR\"},{\"tagid\":8093,\"name\":\"Minigames\"},{\"tagid\":8122,\"name\":\"Level Editor\"},{\"tagid\":8253,\"name\":\"Music-Based Procedural Generation\"},{\"tagid\":8369,\"name\":\"Investigation\"},{\"tagid\":8461,\"name\":\"Well-Written\"},{\"tagid\":8666,\"name\":\"Runner\"},{\"tagid\":8945,\"name\":\"Resource Management\"},{\"tagid\":9130,\"name\":\"Hentai\"},{\"tagid\":9157,\"name\":\"Underwater\"},{\"tagid\":9204,\"name\":\"Immersive Sim\"},{\"tagid\":9271,\"name\":\"Trading Card Game\"},{\"tagid\":9541,\"name\":\"Demons\"},{\"tagid\":9551,\"name\":\"Dating Sim\"},{\"tagid\":9564,\"name\":\"Hunting\"},{\"tagid\":9592,\"name\":\"Dynamic Narration\"},{\"tagid\":9803,\"name\":\"Snow\"},{\"tagid\":9994,\"name\":\"Experience\"},{\"tagid\":10235,\"name\":\"Life Sim\"},{\"tagid\":10383,\"name\":\"Transportation\"},{\"tagid\":10397,\"name\":\"Memes\"},{\"tagid\":10437,\"name\":\"Trivia\"},{\"tagid\":10679,\"name\":\"Time Travel\"},{\"tagid\":10695,\"name\":\"Party-Based RPG\"},{\"tagid\":10808,\"name\":\"Supernatural\"},{\"tagid\":10816,\"name\":\"Split Screen\"},{\"tagid\":11014,\"name\":\"Interactive Fiction\"},{\"tagid\":11095,\"name\":\"Boss Rush\"},{\"tagid\":11104,\"name\":\"Vehicular Combat\"},{\"tagid\":11123,\"name\":\"Mouse only\"},{\"tagid\":11333,\"name\":\"Villain Protagonist\"},{\"tagid\":11634,\"name\":\"Vikings\"},{\"tagid\":12057,\"name\":\"Tutorial\"},{\"tagid\":12095,\"name\":\"Sexual Content\"},{\"tagid\":12190,\"name\":\"Boxing\"},{\"tagid\":12286,\"name\":\"Warhammer 40K\"},{\"tagid\":12472,\"name\":\"Management\"},{\"tagid\":13070,\"name\":\"Solitaire\"},{\"tagid\":13190,\"name\":\"America\"},{\"tagid\":13276,\"name\":\"Tanks\"},{\"tagid\":13382,\"name\":\"Archery\"},{\"tagid\":13577,\"name\":\"Sailing\"},{\"tagid\":13782,\"name\":\"Experimental\"},{\"tagid\":13906,\"name\":\"Game Development\"},{\"tagid\":14139,\"name\":\"Turn-Based Tactics\"},{\"tagid\":14153,\"name\":\"Dungeons & Dragons\"},{\"tagid\":14720,\"name\":\"Nostalgia\"},{\"tagid\":14906,\"name\":\"Intentionally Awkward Controls\"},{\"tagid\":15045,\"name\":\"Flight\"},{\"tagid\":15172,\"name\":\"Conversation\"},{\"tagid\":15277,\"name\":\"Philosophical\"},{\"tagid\":15339,\"name\":\"Documentary\"},{\"tagid\":15564,\"name\":\"Fishing\"},{\"tagid\":15868,\"name\":\"Motocross\"},{\"tagid\":15954,\"name\":\"Silent Protagonist\"},{\"tagid\":16094,\"name\":\"Mythology\"},{\"tagid\":16250,\"name\":\"Gambling\"},{\"tagid\":16598,\"name\":\"Space Sim\"},{\"tagid\":16689,\"name\":\"Time Management\"},{\"tagid\":17015,\"name\":\"Werewolves\"},{\"tagid\":17305,\"name\":\"Strategy RPG\"},{\"tagid\":17337,\"name\":\"Lemmings\"},{\"tagid\":17389,\"name\":\"Tabletop\"},{\"tagid\":17770,\"name\":\"Asynchronous Multiplayer\"},{\"tagid\":17894,\"name\":\"Cats\"},{\"tagid\":17927,\"name\":\"Pool\"},{\"tagid\":18594,\"name\":\"FMV\"},{\"tagid\":19568,\"name\":\"Cycling\"},{\"tagid\":19780,\"name\":\"Submarine\"},{\"tagid\":19995,\"name\":\"Dark Comedy\"},{\"tagid\":21006,\"name\":\"Underground\"},{\"tagid\":21725,\"name\":\"Tactical RPG\"},{\"tagid\":21978,\"name\":\"VR\"},{\"tagid\":22602,\"name\":\"Agriculture\"},{\"tagid\":22955,\"name\":\"Mini Golf\"},{\"tagid\":24003,\"name\":\"Word Game\"},{\"tagid\":24904,\"name\":\"NSFW\"},{\"tagid\":25085,\"name\":\"Touch-Friendly\"},{\"tagid\":26921,\"name\":\"Political Sim\"},{\"tagid\":27758,\"name\":\"Voice Control\"},{\"tagid\":28444,\"name\":\"Snowboarding\"},{\"tagid\":29363,\"name\":\"3D Vision\"},{\"tagid\":29482,\"name\":\"Souls-like\"},{\"tagid\":29855,\"name\":\"Ambient\"},{\"tagid\":30358,\"name\":\"Nature\"},{\"tagid\":30927,\"name\":\"Fox\"},{\"tagid\":31275,\"name\":\"Text-Based\"},{\"tagid\":31579,\"name\":\"Otome\"},{\"tagid\":32322,\"name\":\"Deckbuilding\"},{\"tagid\":33572,\"name\":\"Mahjong\"},{\"tagid\":35079,\"name\":\"Job Simulator\"},{\"tagid\":37799,\"name\":\"Combat Flight Simulator\"},{\"tagid\":40500,\"name\":\"Sexual Themes\"},{\"tagid\":42089,\"name\":\"Jump Scare\"},{\"tagid\":42329,\"name\":\"Coding\"},{\"tagid\":42804,\"name\":\"Action Roguelike\"},{\"tagid\":44868,\"name\":\"LGBTQ+\"},{\"tagid\":47827,\"name\":\"Wrestling\"},{\"tagid\":49213,\"name\":\"Rugby\"},{\"tagid\":51306,\"name\":\"Foreign\"},{\"tagid\":56690,\"name\":\"On-Rails Shooter\"},{\"tagid\":61357,\"name\":\"Electronic Music\"},{\"tagid\":71389,\"name\":\"Spelling\"},{\"tagid\":87918,\"name\":\"Farming Sim\"},{\"tagid\":91114,\"name\":\"Shop Keeper\"},{\"tagid\":92092,\"name\":\"Jet\"},{\"tagid\":96359,\"name\":\"Skating\"},{\"tagid\":97376,\"name\":\"Cozy\"},{\"tagid\":102530,\"name\":\"Elf\"},{\"tagid\":117648,\"name\":\"8-bit Music\"},{\"tagid\":123332,\"name\":\"Bikes\"},{\"tagid\":129761,\"name\":\"ATV\"},{\"tagid\":143739,\"name\":\"Electronic\"},{\"tagid\":150626,\"name\":\"Gaming\"},{\"tagid\":158638,\"name\":\"Cricket\"},{\"tagid\":176981,\"name\":\"Battle Royale\"},{\"tagid\":180368,\"name\":\"Faith\"},{\"tagid\":189941,\"name\":\"Instrumental Music\"},{\"tagid\":198631,\"name\":\"Mystery Dungeon\"},{\"tagid\":198913,\"name\":\"Motorbike\"},{\"tagid\":220585,\"name\":\"Colony Sim\"},{\"tagid\":233824,\"name\":\"Feature Film\"},{\"tagid\":252854,\"name\":\"BMX\"},{\"tagid\":255534,\"name\":\"Automation\"},{\"tagid\":323922,\"name\":\"Musou\"},{\"tagid\":324176,\"name\":\"Hockey\"},{\"tagid\":337964,\"name\":\"Rock Music\"},{\"tagid\":348922,\"name\":\"Steam Machine\"},{\"tagid\":353880,\"name\":\"Looter Shooter\"},{\"tagid\":363767,\"name\":\"Snooker\"},{\"tagid\":379975,\"name\":\"Clicker\"},{\"tagid\":454187,\"name\":\"Traditional Roguelike\"},{\"tagid\":552282,\"name\":\"Wholesome\"},{\"tagid\":603297,\"name\":\"Hardware\"},{\"tagid\":615955,\"name\":\"Idler\"},{\"tagid\":620519,\"name\":\"Hero Shooter\"},{\"tagid\":745697,\"name\":\"Social Deduction\"},{\"tagid\":769306,\"name\":\"Escape Room\"},{\"tagid\":776177,\"name\":\"360 Video\"},{\"tagid\":791774,\"name\":\"Card Battler\"},{\"tagid\":847164,\"name\":\"Volleyball\"},{\"tagid\":856791,\"name\":\"Asymmetric VR\"},{\"tagid\":916648,\"name\":\"Creature Collector\"},{\"tagid\":922563,\"name\":\"Roguevania\"},{\"tagid\":1023537,\"name\":\"Boomer Shooter\"},{\"tagid\":1084988,\"name\":\"Auto Battler\"},{\"tagid\":1091588,\"name\":\"Roguelike Deckbuilder\"},{\"tagid\":1100686,\"name\":\"Outbreak Sim\"},{\"tagid\":1100687,\"name\":\"Automobile Sim\"},{\"tagid\":1100688,\"name\":\"Medical Sim\"},{\"tagid\":1100689,\"name\":\"Open World Survival Craft\"},{\"tagid\":1199779,\"name\":\"Extraction Shooter\"},{\"tagid\":1220528,\"name\":\"Hobby Sim\"},{\"tagid\":1254546,\"name\":\"Football (Soccer)\"},{\"tagid\":1254552,\"name\":\"Football (American)\"}]}"
+		"PrivateApps_157297913"		"[]"
+		"UIStoreLocalSteamUIState"		"{\"nVersion\":1,\"eGameListView\":1,\"collectionFilter\":{\"nFormatVersion\":2,\"strSearchText\":\"\",\"filterGroups\":[{\"rgOptions\":[1,2],\"bAcceptUnion\":true},{\"rgOptions\":[],\"bAcceptUnion\":false},{\"rgOptions\":[],\"bAcceptUnion\":false},{\"rgOptions\":[],\"bAcceptUnion\":false},{\"rgOptions\":[],\"bAcceptUnion\":false},{\"rgOptions\":[],\"bAcceptUnion\":false},{\"rgOptions\":[],\"bAcceptUnion\":false}],\"setSuggestions\":{}},\"collectionFilterGamepad\":{\"nFormatVersion\":2,\"strSearchText\":\"\",\"filterGroups\":[{\"rgOptions\":[1,2,8192],\"bAcceptUnion\":true},{\"rgOptions\":[],\"bAcceptUnion\":false},{\"rgOptions\":[],\"bAcceptUnion\":false},{\"rgOptions\":[],\"bAcceptUnion\":false},{\"rgOptions\":[],\"bAcceptUnion\":false},{\"rgOptions\":[],\"bAcceptUnion\":false},{\"rgOptions\":[],\"bAcceptUnion\":false}],\"setSuggestions\":{}},\"bGroupedByCollection\":true,\"bSortedByRecent\":false,\"mapCollapsedState\":[[\"hidden\",true],[\"uc-Xm+YsdvcAm8v\",true],[\"from-tag-Local 2P\",true],[\"from-tag-Local 4P\",true],[\"from-tag-Local 8P\",true],[\"uc-FlHag5V+ivzx\",true],[\"uc-5UR2ZRrzxVps\",true],[\"uc-B3esyJMCo2Sx\",true],[\"uc-vLb821ESHDR5\",true],[\"uncategorized\",true]],\"currentSelection\":{\"strCollectionId\":\"favorite\",\"nAppId\":632360},\"bGroupBySharedLibraries\":false}"
+		"keyboard_haptic_preset"		"2"
+		"keyboard_haptic_custom"		"{\"eHapticType\":2,\"unIntensity\":4,\"ndBGain\":-5}"
+		"keyboard_trackpad_typing_scale"		"1"
+		"keyboard_trackpding_typing_trigger_as_click"		"true"
+		"keyboard_layout"		"{\"currentLayout\":0,\"selectedLayouts\":[0]}"
+		"keyboard_initial_location_desktop"		"\"center-bottom\""
+		"keyboard_initial_location_overlay"		"\"center-bottom\""
+		"FriendsOwnedGames_storage_377459347"		"{\"version\":1,\"data\":{\"setApps\":[10,20,30,40,50,60,70,80,100,130,220,240,280,300,320,360,400,440,500,550,620,730,1250,3310,3330,3480,3590,4000,17390,17410,17440,17470,19680,22380,24720,24780,35700,35720,39140,39200,47810,49520,78000,91200,94400,95400,105600,108600,113020,201790,202970,202990,211820,212680,212910,213610,218620,219150,219990,220200,220240,232090,232790,233270,235460,236730,237930,237990,242760,243780,244730,245170,246840,248570,248820,250900,251530,252170,257850,261180,261640,262060,263860,266310,274170,274900,281640,282070,282800,285920,286160,287980,289130,292120,294100,294750,305620,310790,311210,311690,313340,319910,320040,322170,322330,323190,323220,326460,327070,329050,330020,339800,349730,359550,359870,361420,367520,367540,373600,380600,383980,386360,386940,392110,396750,400170,400450,404540,408410,410900,413150,414700,418270,418670,422970,427520,431960,433550,433950,435150,440310,445980,449960,457140,460790,461950,470220,485460,489830,493520,503560,504230,513560,520720,521880,523650,524220,526870,527230,528660,530930,530950,531510,535480,546430,548430,552520,552700,553310,553850,571740,572890,582010,582660,588650,595520,601150,603100,606150,607050,610570,622890,627690,631510,632360,636070,637650,646570,648800,690640,692850,692890,701160,718650,723100,736260,739630,746850,748300,760330,774361,785890,792120,798490,811320,837470,843200,846030,848350,858210,865040,867400,873940,880940,881100,892970,899310,937310,938560,956030,960090,960690,990630,996580,998740,1000410,1018830,1026420,1026680,1030300,1043180,1046400,1051690,1064340,1069030,1071870,1078000,1085660,1086940,1091500,1092790,1099640,1113000,1116170,1127400,1127500,1139900,1142080,1145350,1150530,1164940,1168880,1169040,1170880,1179080,1197260,1201540,1217060,1218210,1227690,1229490,1233570,1237320,1237970,1245620,1259790,1260320,1281930,1282730,1283500,1285670,1286350,1286580,1294660,1296610,1313140,1328530,1337520,1341290,1368030,1371690,1378290,1379550,1386900,1406780,1420290,1420300,1435790,1446780,1454400,1455840,1462040,1473350,1475810,1485080,1486520,1494810,1507190,1509960,1512480,1534840,1549690,1557740,1573090,1590910,1593030,1599600,1603180,1621690,1630110,1641890,1657630,1664200,1671210,1676130,1687950,1693980,1730700,1744330,1761390,1782210,1785150,1794680,1796470,1811040,1867530,1880620,1888160,1911610,1927720,1927740,1940340,1943950,1944570,1966720,1970580,1972440,1988550,2016590,2050470,2062430,2063480,2066020,2071280,2073250,2083900,2084000,2100230,2114740,2119270,2131010,2132850,2161700,2187290,2212330,2217000,2246340,2296990,2334730,2357570,2363730,2379780,2386720,2437170,2459550,2471100,2475490,2623190,2667120,2694420,2726450,2767030,2824490,2835570,2849680,2864890,2881650,2909400,2947440,2994020,3032020,3107330,3108510,3191030,3314790,3339880,3384190,3444480,3527290,3716600,3805420,3830210]},\"lastFetchTimeMS\":1763150366319}"
+		"trendingstore_storage"		"{\"version\":2,\"data\":[{\"appid\":457140,\"rgAccountIDs\":[883219596],\"totalFriends\":1},{\"appid\":3513350,\"rgAccountIDs\":[400593755],\"totalFriends\":1},{\"appid\":493520,\"rgAccountIDs\":[1049568397,883219596,377459347],\"totalFriends\":3},{\"appid\":1808500,\"rgAccountIDs\":[94399223],\"totalFriends\":1},{\"appid\":2263360,\"rgAccountIDs\":[121545501],\"totalFriends\":1},{\"appid\":2767030,\"rgAccountIDs\":[94399223],\"totalFriends\":1},{\"appid\":262060,\"rgAccountIDs\":[1049568397],\"totalFriends\":1},{\"appid\":2386720,\"rgAccountIDs\":[436643780,1049568397],\"totalFriends\":2},{\"appid\":252950,\"rgAccountIDs\":[436643780,352095626],\"totalFriends\":2},{\"appid\":550,\"rgAccountIDs\":[121545501],\"totalFriends\":1},{\"appid\":881100,\"rgAccountIDs\":[377459347],\"totalFriends\":1},{\"appid\":1880620,\"rgAccountIDs\":[377459347],\"totalFriends\":1},{\"appid\":1482860,\"rgAccountIDs\":[886610696],\"totalFriends\":1},{\"appid\":870780,\"rgAccountIDs\":[352095626],\"totalFriends\":1},{\"appid\":980610,\"rgAccountIDs\":[121545501],\"totalFriends\":1},{\"appid\":2379780,\"rgAccountIDs\":[377459347],\"totalFriends\":1},{\"appid\":49520,\"rgAccountIDs\":[94399223],\"totalFriends\":1},{\"appid\":2073250,\"rgAccountIDs\":[377459347],\"totalFriends\":1},{\"appid\":1217060,\"rgAccountIDs\":[121545501,377459347],\"totalFriends\":2},{\"appid\":460930,\"rgAccountIDs\":[37667275],\"totalFriends\":1},{\"appid\":1172470,\"rgAccountIDs\":[121545501,467872769],\"totalFriends\":2},{\"appid\":871720,\"rgAccountIDs\":[436643780],\"totalFriends\":1},{\"appid\":311690,\"rgAccountIDs\":[1049568397],\"totalFriends\":1},{\"appid\":3917870,\"rgAccountIDs\":[121545501],\"totalFriends\":1},{\"appid\":2994020,\"rgAccountIDs\":[1049568397],\"totalFriends\":1},{\"appid\":2212330,\"rgAccountIDs\":[1049568397],\"totalFriends\":1},{\"appid\":1091500,\"rgAccountIDs\":[400593755],\"totalFriends\":1},{\"appid\":4046820,\"rgAccountIDs\":[305621230],\"totalFriends\":1},{\"appid\":1260320,\"rgAccountIDs\":[1049568397],\"totalFriends\":1},{\"appid\":1002300,\"rgAccountIDs\":[436643780],\"totalFriends\":1},{\"appid\":431960,\"rgAccountIDs\":[377459347,352095626],\"totalFriends\":2},{\"appid\":646570,\"rgAccountIDs\":[377459347],\"totalFriends\":1},{\"appid\":2062430,\"rgAccountIDs\":[305621230,377459347],\"totalFriends\":2},{\"appid\":1296610,\"rgAccountIDs\":[377459347],\"totalFriends\":1},{\"appid\":3314790,\"rgAccountIDs\":[1049568397,377459347],\"totalFriends\":2},{\"appid\":2215430,\"rgAccountIDs\":[352095626],\"totalFriends\":1},{\"appid\":548430,\"rgAccountIDs\":[883219596],\"totalFriends\":1},{\"appid\":2139460,\"rgAccountIDs\":[37667275],\"totalFriends\":1},{\"appid\":105600,\"rgAccountIDs\":[352095626],\"totalFriends\":1},{\"appid\":1281930,\"rgAccountIDs\":[352095626],\"totalFriends\":1},{\"appid\":960090,\"rgAccountIDs\":[1049568397],\"totalFriends\":1},{\"appid\":1030300,\"rgAccountIDs\":[1049568397],\"totalFriends\":1},{\"appid\":1617400,\"rgAccountIDs\":[436643780],\"totalFriends\":1},{\"appid\":391220,\"rgAccountIDs\":[352095626],\"totalFriends\":1},{\"appid\":250900,\"rgAccountIDs\":[1049568397,377459347],\"totalFriends\":2},{\"appid\":3241660,\"rgAccountIDs\":[121545501,400593755],\"totalFriends\":2},{\"appid\":381210,\"rgAccountIDs\":[121545501,305621230],\"totalFriends\":2},{\"appid\":291550,\"rgAccountIDs\":[400593755],\"totalFriends\":1},{\"appid\":275850,\"rgAccountIDs\":[352095626],\"totalFriends\":1},{\"appid\":2171440,\"rgAccountIDs\":[436643780],\"totalFriends\":1}],\"lastFetchTimeMS\":1763149039178}"
+		"FriendsOwnedGames_storage_436643780"		"{\"version\":1,\"data\":{\"setApps\":[730,4000,17390,35700,57300,105600,113020,200210,211820,216090,220200,225080,230410,232790,239200,240720,245170,248570,250260,250900,252950,255710,261180,265930,266310,282070,284160,286000,286160,288470,291550,305620,311690,312520,320040,321400,322170,322330,322500,323220,323850,326460,327070,333640,334230,334940,346900,349730,356670,365670,367540,381210,386940,392110,397900,404540,408410,410700,410710,412020,418270,431960,435400,438100,442070,444090,444640,445190,445980,449960,465200,470220,474960,477160,503560,508440,516110,520720,521880,523650,526870,530320,530930,546430,558990,571740,572890,579720,594040,598980,607050,609850,616560,622890,627690,631770,632360,636070,645630,646570,648800,674940,676430,687850,701160,702670,707680,718650,723100,733790,739630,748300,751780,753650,757240,774461,785890,793460,813630,823130,834450,844260,846030,847370,848310,867400,871530,871720,873940,874390,876160,880940,881100,892970,897450,899310,916100,924970,934840,938560,945360,960090,975370,994140,996580,998740,999220,999860,1016120,1016790,1026420,1026820,1048100,1062160,1069030,1078760,1103730,1106850,1113940,1128810,1137460,1142080,1154810,1167630,1173370,1186740,1191900,1197260,1214280,1227280,1229490,1245620,1260320,1270990,1281930,1285670,1286710,1291340,1296610,1304680,1337520,1379550,1404850,1422450,1433860,1449560,1473350,1485080,1509960,1533420,1557740,1585910,1609160,1617400,1620690,1621690,1641890,1714040,1740930,1759440,1782210,1785150,1794680,1812820,1911390,1942280,1943950,1966720,2062920,2073850,2088570,2141910,2171440,2187230,2353760,2386720,2477090,2567870,2867730,2881650,2994020,3191030,3198680,3314790,3347820,3384190,3478820,3498260,3527290,3830210,3833670]},\"lastFetchTimeMS\":1763150366117}"
+		"FriendsOwnedGames_storage_166511211"		"{\"version\":1,\"data\":{\"setApps\":[70,220,320,360,400,440,500,550,620,730,4000,6880,7940,8190,8930,32440,32510,43160,49520,63380,72850,95400,105600,108600,108710,202750,202970,202990,207140,208650,210970,211820,212910,214770,218230,218620,220240,225540,227300,230410,235900,238320,239140,240720,242760,243870,246620,246840,250900,252950,257510,261180,261640,262280,264710,265630,268910,270880,271590,275390,275850,280790,285900,286160,290340,291550,298110,304050,304930,306130,307690,311690,312990,317360,322330,326460,328080,329430,331670,334230,339800,346010,346110,346120,356640,361420,362890,365450,365670,367520,367540,369990,370360,374320,375820,379430,381210,383870,386280,386360,386940,388880,395570,397460,400940,404790,407530,413150,414700,417860,418650,423230,427240,431240,431250,431960,433340,434170,442070,460950,466560,468920,470220,471810,474750,477160,493520,495420,499180,503560,504210,504230,526870,527230,530350,534550,548430,552520,553310,557340,558990,571740,578080,578330,578620,582010,582500,582660,588650,590830,606150,610180,610570,617830,619150,621060,632360,632470,646570,648800,673450,674940,677160,677620,688130,714010,716490,717640,728740,728880,730390,731490,735290,739630,745920,753650,757240,765410,774461,782330,792100,800270,812140,820500,823130,824270,846470,847370,848450,865360,870780,880940,883710,892970,897450,900270,911400,945360,957780,962130,969990,972660,973810,990630,996580,1016920,1037020,1041920,1046030,1048100,1061910,1070710,1071870,1085660,1086940,1091570,1123770,1128810,1130410,1139900,1172380,1172470,1180660,1194250,1197260,1203710,1211630,1225560,1225570,1237970,1242980,1245620,1259420,1260320,1271400,1281930,1313140,1326470,1334000,1341290,1369320,1386730,1393570,1422450,1426210,1446780,1475810,1483880,1485080,1509960,1533420,1549970,1552350,1557740,1568400,1585220,1593500,1607680,1608450,1629940,1657630,1670460,1697700,1712840,1782210,1785150,1801110,1817070,1817190,1850960,1867190,1938090,1943950,1966720,1989270,1990740,2012840,2134320,2173900,2259310,2273110,2296990,2330500,2357570,2365810,2386720,2437170,2475490,2530430,2570630,2580020,2661300,2703850,2752710,2763670,2767030,2794610,2835570,2985610,3011030,3048140,3126330,3146520,3167550,3240220,3241660,3274300,3461920,3525360,3527290,3595230]},\"lastFetchTimeMS\":1763150366119}"
+		"FriendsOwnedGames_storage"		"{\"m_rgStorageKeys\":[377459347,436643780,166511211]}"
+		"friendstore_playercache"		"[{\"steamid\":\"76561198337725075\",\"persona_name\":\"Blu Solo Cup\",\"avatar_hash\":\"feb554f56061664a79d915e955cff5bc62af735b\",\"nickname\":\"Weiland\"},{\"steamid\":\"76561198126776939\",\"persona_name\":\"Draco\",\"avatar_hash\":\"4132825aa702723569ae7995fc35eca3322d7a81\",\"nickname\":\"Ricardo\"},{\"steamid\":\"76561198396909508\",\"persona_name\":\"Syd4r\",\"avatar_hash\":\"f8bf7930570858a1be39c53cbfedb008b0b5aeaf\",\"nickname\":\"Andy\"}]"
+		"GetEquippedProfileItemsForUser76561198117563641"		"{\"profile_background\":{\"communityitemid\":\"9758578022\",\"image_large\":\"items/991980/07e916b4a692ede3a52f4ba1dfb478a3cf81a5b6.jpg\",\"name\":\"Cozy Cottage - TF2 Holiday\",\"item_title\":\"Cozy Cottage - Team Fortress 2 Holiday\",\"item_description\":\"A Cozy Cottage profile background for Team Fortress 2\",\"appid\":991980,\"item_type\":64,\"item_class\":3,\"equipped_flags\":1,\"profile_colors\":[]},\"mini_profile_background\":{\"profile_colors\":[]},\"avatar_frame\":{\"profile_colors\":[]},\"animated_avatar\":{\"profile_colors\":[]},\"profile_modifier\":{\"profile_colors\":[]},\"steam_deck_keyboard_skin\":{\"profile_colors\":[]}}"
+		"ChatStorePopupState_157297913"		"{\"window_restore_details\":\"1&x=610&y=235&w=740&h=650&min=1\",\"defaultTabs\":{\"tabs\":[\"f436643780\"],\"active_tab\":\"f436643780\"},\"bFriendsListVisible\":false,\"always_restore\":false,\"bFriendsListCollapsed\":false}"
+		"FriendStoreLocalPrefs_157297913"		"{\"ePersonaState\":1,\"strNonFriendsAllowedToMsg\":\"\"}"
+		"OverlaySavedDataV2_526870_windows"		"{\"version\":2,\"data\":[[\"GameOverview\",1],[\"FriendsList\",1],[\"Settings\",0]]}"
+		"OverlaySavedDataV2_240720_windows"		"{\"version\":2,\"data\":[[\"GameOverview\",1],[\"FriendsList\",1],[\"Settings\",1]]}"
+		"deck_compatibility_feedback_ask"		"[]"
+		"deck_compatibility_feedback_eligible_apps"		"{}"
+		"OverlaySavedDataV2_440_windows"		"{\"version\":2,\"data\":[[\"GameOverview\",0],[\"FriendsList\",1],[\"Players\",1],[\"Browser\",1]]}"
+		"apps"
+		{
+			"440"
+			{
+				"DefaultLaunchOption"
+				{
+					"a49ab36e"		"0"
+				}
+			}
+		}
+		"OverlaySavedDataV2_440_webrequests"		"{\"version\":1,\"data\":{\"activeWebPageRequestID\":2,\"rgRequests\":[{\"requestid\":1,\"strURL\":\"http://www.google.com\"},{\"requestid\":2,\"strURL\":\"https://steamcommunity.com/profiles/76561198428372882\",\"strLastURL\":\"https://steamcommunity.com/profiles/76561198428372882\",\"strTitle\":\"Steam Community :: Steam Badges :: Community Contributor\"}]}}"
+		"FriendGroupCollapse_157297913"		"{\"groups\":{\"offline\":false,\"outgoing\":true}}"
+		"LaunchOptionTipsShown"		"3"
+		"OverlaySavedDataV2_632360_windows"		"{\"version\":2,\"data\":[[\"GameOverview\",1],[\"FriendsList\",1],[\"Settings\",0]]}"
+		"OverlaySavedDataV2_2386720_webrequests"		"{\"version\":1,\"data\":{\"activeWebPageRequestID\":2,\"rgRequests\":[{\"requestid\":1,\"strURL\":\"http://www.google.com\"},{\"requestid\":2,\"strURL\":\"https://store.steampowered.com/app/3153370/\"}]}}"
+		"OverlaySavedDataV2_2386720_windows"		"{\"version\":2,\"data\":[[\"GameOverview\",1],[\"FriendsList\",1],[\"Browser\",1]]}"
+		"user-collections"		"{}"
+	}
+	"system"
+	{
+		"PushToTalkKey"		"0"
+		"InGameOverlayShowFPSCorner"		"0"
+		"InGameOverlayShowFPSDetailLevel"		"2"
+		"InGameOverlayShowFPSBGOpacity"		"0.200000"
+		"InGameOverlayScreenshotHotKey"		"KEY_NONE"
+	}
+	"FavoriteServersLastUpdateTime"		"1763149037"
+	"UserAppConfig"
+	{
+		"440"		"00696e7465726e616c00016c616e677561676500656e676c697368000808"
+		"526870"		"00696e7465726e616c00016c616e677561676500656e676c697368000808"
+		"240720"		"00696e7465726e616c00016c616e677561676500656e676c697368000808"
+		"250820"		"00696e7465726e616c0001426574614b6579006265746100016c616e677561676500656e676c697368000808"
+		"632360"		"00696e7465726e616c00016c616e677561676500656e676c697368000808"
+		"1229490"		"00696e7465726e616c00016c616e677561676500656e676c697368000808"
+		"2386720"		"00696e7465726e616c00016c616e677561676500656e676c697368000808"
+		"202970"		"00696e7465726e616c00016c616e677561676500656e676c697368000808"
+	}
+	"RecentLocalPlayedGameIDs"		"28a6090000000000f8ca1869b2c2120000000000b0ca18690000000208bac2953db9166900000002c7cadcbb3cb71669da180300000000005a501669206b2400000000001c6b1569b801000000000000bcde1369c4d3030000000000ffbb0a6950ac0300000000008fce0669063a150000000000efc80669e055100000000000f4c70669160a080000000000cbac0369ceca16000000000035a80369bed818000000000041100369"
+	"depots"
+	{
+		"1628351"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763076276"
+				}
+			}
+		}
+		"441"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1761947043"
+				}
+			}
+		}
+		"440"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763239080"
+				}
+			}
+		}
+		"232253"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1761947043"
+				}
+			}
+		}
+		"1493711"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762577845"
+				}
+			}
+		}
+		"228988"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1761858179"
+				}
+			}
+		}
+		"526871"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762906356"
+				}
+			}
+		}
+		"526870"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762455793"
+				}
+			}
+		}
+		"1070561"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762062886"
+				}
+			}
+		}
+		"240723"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762062887"
+				}
+			}
+		}
+		"240720"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762062894"
+				}
+			}
+		}
+		"1391111"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763069341"
+				}
+			}
+		}
+		"250823"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762321329"
+				}
+			}
+		}
+		"250824"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762321339"
+				}
+			}
+		}
+		"250827"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762321350"
+				}
+			}
+		}
+		"250828"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762321326"
+				}
+			}
+		}
+		"250829"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762321327"
+				}
+			}
+		}
+		"250830"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762321351"
+				}
+			}
+		}
+		"250832"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762321367"
+				}
+			}
+		}
+		"632361"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762564191"
+				}
+			}
+		}
+		"632360"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762753762"
+				}
+			}
+		}
+		"1229490"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763240650"
+				}
+			}
+		}
+		"1229491"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1762906415"
+				}
+			}
+		}
+		"2386723"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763016572"
+				}
+			}
+		}
+		"2386720"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763016592"
+				}
+			}
+		}
+		"202971"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763076279"
+				}
+			}
+		}
+		"202972"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763076290"
+				}
+			}
+		}
+		"202973"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763076332"
+				}
+			}
+		}
+		"202974"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763076336"
+				}
+			}
+		}
+		"202975"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763076274"
+				}
+			}
+		}
+		"202981"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763076420"
+				}
+			}
+		}
+		"212931"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763076440"
+				}
+			}
+		}
+		"202998"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763076275"
+				}
+			}
+		}
+		"202970"
+		{
+			"CDN"
+			{
+				"edge.steam-dns.top.comcast.net"
+				{
+					"token"		""
+					"Expires"		"1763076280"
+				}
+			}
+		}
+	}
+	"LibraryDisplaySize"		"1"
+	"nettickets"
+	{
+		"526870"		"010000004c1e067addf5a8880ce43caab853af8eeb49e1a91945dbbb44d77e049de7dfb510660d0629d81d61a1e4404271453aceaa568b0626d3ce80d75b7b678079c3d6acfc0658f45ff9e740ed53509b5918111718736d9ff8c26aff71017b0aff6441a753c287a5c9daf6393d0e37841d23964b6651cecbf1f902403993f02df0b51162094fd72f29c0550412b175c6db364f62a2313c2b68ffbec28f7dd86f12685599d81952d84ff3277a53f920b6924fc06fe51a55bb34653ecf216b83d06998b02de1a603991e31be3501fc63b2946f632ab013fbe4117edbf62483cd31965f8b78e582545efda00535559204574b501fa4af6913f31c0879"
+		"440"		"010000004c1ea1c1fd5942a92e71176608da7828f16c94830ad5be0821eb00141339d687c70c4b7408df594ecfff5cc764a65c476241114b5e1f4f702f4283be7b150646576b0659f45ffae740ed53f72079b4fb363ae64653484bbd596b240e20ecf4241436fef9b54704ff0bea6437841d23964b6651cecb29821240394bc93df0b53ff5731f5cafd115196d1ab065d7b84d2565b335302f65a1b3c38c7edf6f1a695c99de1b51dd4af1226261dbb3e9a8d0135a6168b276625ec53c435f7649e7a956f8cfa6d99c1cfd3ca8fdcd7f80715f9967ab90f718c8f3394cf89fe0e18c79661f3d059a92025e37614e27444d61ebb3cc0d03fa7d3f8d"
+		"2386720"		"010000004c1edd3dafe6663755272062ea477f198b6224b3b89a088c0d4f1d5dc1ed8d87db9671bd50abb12310a8d5aa4072e9eb4871f5824aaee54b8ad04a89f8f26905f4f90647f45ff8e740ed538bdc2b0bdfa841b07157aad6ba68112abe105ebb92901a5ae4fc95d0a40bf6fe37841d23964b6651cecb3f061440395d453cf0b52720b81487a4a93880487bb974d6ca553408a52038276cf2e0cf8e7edb6812605490d81f50db4af6257f4bcb0225cd755fbcd09e2799c1ab755248d750439dc08b67a75257b7b89969ea95d642fb6bc3da4c94c7ef049acc79866b12bd5badb5e25a9e00b90b9239a7a9a51067842b8a13b58d0e340ace6fb824"
+	}
+	"LastInstallFolderIndex"		"1"
+	"LibraryDisableCommunityContent"		"1"
+}
